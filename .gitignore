@@ -1,0 +1,13 @@
+# secrets locaux
+.env
+
+# resultats bruts du protocole complet : regeneres par ./scripts/run_all.sh
+results/full/
+logs/full/
+reports/full/
+# echauffements ecartes
+results/*/warmup/
+logs/*/warmup/
+# tableaux de bord JMeter du mode smoke : regenerables avec jmeter -g a partir des .jtl
+reports/smoke/
+results/*/.stop_*
