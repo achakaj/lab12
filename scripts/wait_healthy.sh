@@ -5,7 +5,7 @@
 set -euo pipefail
 source "$(dirname "$0")/lib.sh"
 
-TIMEOUT="${WAIT_TIMEOUT:-240}"
+TIMEOUT="${WAIT_TIMEOUT:-480}"
 frameworks=("$@")
 if [ ${#frameworks[@]} -eq 0 ]; then frameworks=(spring express laravel); fi
 

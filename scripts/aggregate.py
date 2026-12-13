@@ -344,6 +344,24 @@ def charts(med, out_dir, mode):
     return made
 
 
+def update_report(md_text, mode):
+    """Remplace dans docs/RAPPORT.md la section entre les marqueurs du mode donne."""
+    report = ROOT / "docs" / "RAPPORT.md"
+    begin, end = f"<!-- RESULTATS_{mode.upper()}:DEBUT -->", f"<!-- RESULTATS_{mode.upper()}:FIN -->"
+    if not report.exists():
+        return False
+    text = report.read_text(encoding="utf-8")
+    if begin not in text or end not in text:
+        return False
+    head, rest = text.split(begin, 1)
+    _, tail = rest.split(end, 1)
+    # chemins des graphiques relatifs a docs/
+    imgs = "\n".join(
+        f"![{p.stem}](charts/{mode}/{p.name})" for p in sorted((ROOT / "docs" / "charts" / mode).glob("*.png")))
+    report.write_text(f"{head}{begin}\n{md_text}\n{imgs}\n{end}{tail}", encoding="utf-8")
+    return True
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--mode", default="full", choices=["full", "smoke"])
@@ -365,8 +383,11 @@ def main():
     med.to_csv(res_dir / "summary.csv", index=False, float_format="%.3f")
 
     docs = ROOT / "docs"
-    (docs / f"results_{args.mode}.md").write_text(markdown(med, per_run, res_dir, args.mode, info), encoding="utf-8")
+    md_text = markdown(med, per_run, res_dir, args.mode, info)
+    (docs / f"results_{args.mode}.md").write_text(md_text, encoding="utf-8")
     made = charts(med, docs / "charts" / args.mode, args.mode)
+    if update_report(md_text, args.mode):
+        print(f"docs/RAPPORT.md mis a jour (section RESULTATS_{args.mode.upper()})")
     print(f"{len(per_run)} lignes par execution, {len(med)} lignes agregees, {len(made)} graphiques")
     print(f"-> {res_dir / 'summary.csv'}, docs/results_{args.mode}.md, docs/charts/{args.mode}/")
     return 0

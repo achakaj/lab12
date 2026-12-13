@@ -68,3 +68,14 @@ startup() {
   echo "| Demarrage jusqu'a healthy, mediane (s, mode $mode) | $(startup spring) | $(startup express) | $(startup laravel) |"
 } > "$out"
 cat "$out"
+
+# remplace la section MAINTENABILITE de docs/RAPPORT.md par le tableau ci-dessus
+report="docs/RAPPORT.md"
+if [ -f "$report" ] && grep -q '<!-- MAINTENABILITE:DEBUT -->' "$report"; then
+  awk -v table="$out" '
+    /<!-- MAINTENABILITE:DEBUT -->/ { print; while ((getline line < table) > 0) print line; skip = 1; next }
+    /<!-- MAINTENABILITE:FIN -->/ { skip = 0 }
+    !skip { print }
+  ' "$report" > "$report.tmp" && mv "$report.tmp" "$report"
+  echo "section maintenabilite de $report mise a jour"
+fi

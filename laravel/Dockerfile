@@ -39,7 +39,7 @@ ENV APP_ENV=production \
     QUEUE_CONNECTION=sync
 
 EXPOSE 8000
-HEALTHCHECK --interval=5s --timeout=3s --start-period=30s --retries=10 \
+HEALTHCHECK --interval=5s --timeout=3s --start-period=60s --retries=30 \
   CMD wget -qO- http://127.0.0.1:8000/health > /dev/null || exit 1
 ENTRYPOINT ["lab12-entrypoint"]
 CMD ["supervisord", "-c", "/etc/supervisord.conf"]
