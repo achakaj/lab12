@@ -1,0 +1,8 @@
+# Variante qui reproduit le setup du sujet : Laravel sur "php artisan serve"
+# (serveur de developpement PHP mono-thread, sans OPcache en CLI).
+# A utiliser UNIQUEMENT pour montrer a quel point la comparaison serait faussee :
+#   docker compose -f docker-compose.yml -f docker-compose.artisan-serve.yml up -d laravel
+services:
+  laravel:
+    user: www-data
+    command: ["php", "artisan", "serve", "--host=0.0.0.0", "--port=8000"]
