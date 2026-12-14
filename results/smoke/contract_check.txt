@@ -1,0 +1,21 @@
+requete                      spring    express   laravel   identique
+GET /health                  200       200       200       oui
+GET /api/products            200       200       200       oui
+GET /api/products/1          200       200       200       oui
+GET /api/products/999999     404       404       404       oui
+GET /api/products/abc        404       404       404       oui
+POST nom vide, prix negatif  400       400       400       oui
+POST corps vide {}           400       400       400       oui
+POST prix en chaine          400       400       400       oui
+POST prix trop grand         400       400       400       oui
+POST JSON invalide           400       400       400       oui
+POST valide                  201       201       201       oui
+PUT valide                   200       200       200       oui
+PUT invalide                 400       400       400       oui
+GET apres PUT                200       200       200       oui
+DELETE                       204       204       204       oui
+DELETE deja supprime         404       404       404       oui
+GET apres DELETE             404       404       404       oui
+PUT id inconnu               404       404       404       oui
+
+Contrat identique sur 3 API (18 requetes comparees).

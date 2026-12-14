@@ -1,0 +1,150 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1797218132831,332,POST /api/products,201,Created,Utilisateurs virtuels 1-1,text,true,,246,245,8,8,http://localhost:28000/api/products,317,0,103
+1797218132831,444,POST /api/products,201,Created,Utilisateurs virtuels 1-2,text,true,,246,245,9,9,http://localhost:28000/api/products,443,0,103
+1797218132919,543,POST /api/products,201,Created,Utilisateurs virtuels 1-6,text,true,,246,245,10,10,http://localhost:28000/api/products,541,0,16
+1797218132832,744,POST /api/products,201,Created,Utilisateurs virtuels 1-4,text,true,,246,245,10,10,http://localhost:28000/api/products,744,0,103
+1797218132832,876,POST /api/products,201,Created,Utilisateurs virtuels 1-5,text,true,,246,245,10,10,http://localhost:28000/api/products,875,0,103
+1797218132831,976,POST /api/products,201,Created,Utilisateurs virtuels 1-3,text,true,,246,245,10,10,http://localhost:28000/api/products,963,0,103
+1797218133008,1044,POST /api/products,201,Created,Utilisateurs virtuels 1-7,text,true,,247,245,10,10,http://localhost:28000/api/products,1039,0,2
+1797218133095,1161,POST /api/products,201,Created,Utilisateurs virtuels 1-8,text,true,,247,245,10,10,http://localhost:28000/api/products,1160,0,4
+1797218133195,1292,POST /api/products,201,Created,Utilisateurs virtuels 1-9,text,true,,247,245,10,10,http://localhost:28000/api/products,1289,0,2
+1797218133308,1308,POST /api/products,201,Created,Utilisateurs virtuels 1-10,text,true,,247,245,10,10,http://localhost:28000/api/products,1308,0,4
+1797218133339,1377,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-1,text,true,,241,249,10,10,http://localhost:28000/api/products/4,1376,0,4
+1797218133347,1445,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-2,text,true,,241,249,10,10,http://localhost:28000/api/products/5,1444,0,3
+1797218133467,1430,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-6,text,true,,241,249,10,10,http://localhost:28000/api/products/6,1426,0,3
+1797218133579,1361,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-4,text,true,,241,249,10,10,http://localhost:28000/api/products/7,1358,0,2
+1797218133711,1284,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-5,text,true,,241,249,10,10,http://localhost:28000/api/products/8,1283,0,3
+1797218133811,1254,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-3,text,true,,241,249,10,10,http://localhost:28000/api/products/9,1253,0,3
+1797218134055,1079,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-7,text,true,,242,250,10,10,http://localhost:28000/api/products/10,1076,0,3
+1797218134259,916,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-8,text,true,,242,250,10,10,http://localhost:28000/api/products/11,915,0,2
+1797218134490,740,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-9,text,true,,242,250,10,10,http://localhost:28000/api/products/12,738,0,2
+1797218134619,649,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-10,text,true,,242,250,10,10,http://localhost:28000/api/products/13,649,0,2
+1797218134717,633,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-1,,true,,140,214,10,10,http://localhost:28000/api/products/4,0,0,3
+1797218134793,591,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-2,,true,,140,214,10,10,http://localhost:28000/api/products/5,0,0,2
+1797218134899,516,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-6,,true,,140,214,10,10,http://localhost:28000/api/products/6,0,0,2
+1797218134941,528,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-4,,true,,140,214,10,10,http://localhost:28000/api/products/7,0,0,4
+1797218134996,531,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-5,,true,,140,214,10,10,http://localhost:28000/api/products/8,0,0,2
+1797218135066,513,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-3,,true,,140,214,10,10,http://localhost:28000/api/products/9,0,0,3
+1797218135136,510,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-7,,true,,140,215,10,10,http://localhost:28000/api/products/10,0,0,3
+1797218135176,513,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-8,,true,,140,215,10,10,http://localhost:28000/api/products/11,0,0,2
+1797218135231,526,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-9,,true,,140,215,10,10,http://localhost:28000/api/products/12,0,0,2
+1797218135272,524,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-10,,true,,140,215,10,10,http://localhost:28000/api/products/13,0,0,3
+1797218135352,513,POST /api/products,201,Created,Utilisateurs virtuels 1-1,text,true,,247,245,10,10,http://localhost:28000/api/products,510,0,2
+1797218135387,524,POST /api/products,201,Created,Utilisateurs virtuels 1-2,text,true,,247,245,10,10,http://localhost:28000/api/products,524,0,3
+1797218135417,560,POST /api/products,201,Created,Utilisateurs virtuels 1-6,text,true,,247,245,10,10,http://localhost:28000/api/products,557,0,3
+1797218135471,571,POST /api/products,201,Created,Utilisateurs virtuels 1-4,text,true,,247,245,10,10,http://localhost:28000/api/products,571,0,3
+1797218135529,571,POST /api/products,201,Created,Utilisateurs virtuels 1-5,text,true,,247,245,10,10,http://localhost:28000/api/products,563,0,3
+1797218135580,580,POST /api/products,201,Created,Utilisateurs virtuels 1-3,text,true,,247,245,10,10,http://localhost:28000/api/products,578,0,3
+1797218135647,556,POST /api/products,201,Created,Utilisateurs virtuels 1-7,text,true,,247,245,10,10,http://localhost:28000/api/products,553,0,2
+1797218135690,571,POST /api/products,201,Created,Utilisateurs virtuels 1-8,text,true,,247,245,10,10,http://localhost:28000/api/products,571,0,3
+1797218135759,542,POST /api/products,201,Created,Utilisateurs virtuels 1-9,text,true,,247,245,10,10,http://localhost:28000/api/products,540,0,3
+1797218135797,553,POST /api/products,201,Created,Utilisateurs virtuels 1-10,text,true,,247,245,10,10,http://localhost:28000/api/products,552,0,3
+1797218135867,518,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-1,text,true,,242,250,10,10,http://localhost:28000/api/products/14,517,0,3
+1797218135914,536,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-2,text,true,,242,250,10,10,http://localhost:28000/api/products/15,535,0,2
+1797218135979,563,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-6,text,true,,242,250,10,10,http://localhost:28000/api/products/16,562,0,3
+1797218136044,556,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-4,text,true,,242,250,10,10,http://localhost:28000/api/products/17,551,0,2
+1797218136105,560,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-5,text,true,,242,250,10,10,http://localhost:28000/api/products/18,559,0,2
+1797218136162,586,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-3,text,true,,242,250,10,10,http://localhost:28000/api/products/19,585,0,3
+1797218136206,644,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-7,text,true,,242,250,10,10,http://localhost:28000/api/products/20,643,0,2
+1797218136264,689,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-8,text,true,,242,250,10,10,http://localhost:28000/api/products/21,688,0,2
+1797218136304,680,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-9,text,true,,242,250,10,10,http://localhost:28000/api/products/22,679,0,2
+1797218136353,692,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-10,text,true,,242,250,10,10,http://localhost:28000/api/products/23,691,0,3
+1797218136386,697,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-1,,true,,140,215,10,10,http://localhost:28000/api/products/14,0,0,2
+1797218136451,665,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-2,,true,,140,215,10,10,http://localhost:28000/api/products/15,0,0,3
+1797218136543,609,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-6,,true,,140,215,10,10,http://localhost:28000/api/products/16,0,0,2
+1797218136602,576,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-4,,true,,140,215,10,10,http://localhost:28000/api/products/17,0,0,3
+1797218136666,536,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-5,,true,,140,215,10,10,http://localhost:28000/api/products/18,0,0,2
+1797218136749,479,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-3,,true,,140,215,10,10,http://localhost:28000/api/products/19,0,0,2
+1797218136852,404,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-7,,true,,140,215,10,10,http://localhost:28000/api/products/20,0,0,3
+1797218136955,336,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-8,,true,,140,215,10,10,http://localhost:28000/api/products/21,0,0,2
+1797218136986,326,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-9,,true,,140,215,10,10,http://localhost:28000/api/products/22,0,0,2
+1797218137046,297,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-10,,true,,140,215,10,10,http://localhost:28000/api/products/23,0,0,4
+1797218137085,284,POST /api/products,201,Created,Utilisateurs virtuels 1-1,text,true,,247,245,10,10,http://localhost:28000/api/products,283,0,1
+1797218137117,325,POST /api/products,201,Created,Utilisateurs virtuels 1-2,text,true,,247,245,10,10,http://localhost:28000/api/products,324,0,2
+1797218137153,316,POST /api/products,201,Created,Utilisateurs virtuels 1-6,text,true,,247,245,10,10,http://localhost:28000/api/products,315,0,2
+1797218137179,317,POST /api/products,201,Created,Utilisateurs virtuels 1-4,text,true,,247,245,10,10,http://localhost:28000/api/products,317,0,3
+1797218137204,316,POST /api/products,201,Created,Utilisateurs virtuels 1-5,text,true,,247,245,10,10,http://localhost:28000/api/products,315,0,2
+1797218137229,317,POST /api/products,201,Created,Utilisateurs virtuels 1-3,text,true,,247,245,10,10,http://localhost:28000/api/products,316,0,2
+1797218137257,313,POST /api/products,201,Created,Utilisateurs virtuels 1-7,text,true,,247,245,10,10,http://localhost:28000/api/products,312,0,2
+1797218137293,301,POST /api/products,201,Created,Utilisateurs virtuels 1-8,text,true,,247,245,10,10,http://localhost:28000/api/products,301,0,2
+1797218137313,304,POST /api/products,201,Created,Utilisateurs virtuels 1-9,text,true,,247,245,10,10,http://localhost:28000/api/products,304,0,2
+1797218137344,303,POST /api/products,201,Created,Utilisateurs virtuels 1-10,text,true,,247,245,10,10,http://localhost:28000/api/products,302,0,3
+1797218137371,302,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-1,text,true,,242,250,10,10,http://localhost:28000/api/products/24,301,0,2
+1797218137444,255,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-2,text,true,,242,250,10,10,http://localhost:28000/api/products/25,254,0,2
+1797218137471,269,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-6,text,true,,242,250,10,10,http://localhost:28000/api/products/26,268,0,1
+1797218137498,273,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-4,text,true,,242,250,10,10,http://localhost:28000/api/products/27,272,0,2
+1797218137522,278,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-5,text,true,,242,250,10,10,http://localhost:28000/api/products/28,277,0,1
+1797218137548,289,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-3,text,true,,242,250,10,10,http://localhost:28000/api/products/29,289,0,2
+1797218137572,294,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-7,text,true,,242,250,10,10,http://localhost:28000/api/products/30,292,0,2
+1797218137596,348,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-8,text,true,,242,250,10,10,http://localhost:28000/api/products/31,347,0,2
+1797218137620,349,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-9,text,true,,242,250,10,10,http://localhost:28000/api/products/32,348,0,1
+1797218137649,346,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-10,text,true,,242,250,10,10,http://localhost:28000/api/products/33,345,0,1
+1797218137674,342,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-1,,true,,140,215,10,10,http://localhost:28000/api/products/24,0,0,2
+1797218137701,341,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-2,,true,,140,215,10,10,http://localhost:28000/api/products/25,0,0,2
+1797218137741,321,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-6,,true,,140,215,10,10,http://localhost:28000/api/products/26,0,0,2
+1797218137772,315,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-4,,true,,140,215,10,10,http://localhost:28000/api/products/27,0,0,2
+1797218137801,309,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-5,,true,,140,215,10,10,http://localhost:28000/api/products/28,0,0,2
+1797218137839,300,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-3,,true,,140,215,10,10,http://localhost:28000/api/products/29,0,0,2
+1797218137866,303,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-7,,true,,140,215,10,10,http://localhost:28000/api/products/30,0,0,2
+1797218137945,252,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-8,,true,,140,215,10,10,http://localhost:28000/api/products/31,0,0,2
+1797218137970,256,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-9,,true,,140,215,10,10,http://localhost:28000/api/products/32,0,0,2
+1797218137995,258,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-10,,true,,140,215,10,10,http://localhost:28000/api/products/33,0,0,2
+1797218138017,340,POST /api/products,201,Created,Utilisateurs virtuels 1-1,text,true,,247,245,10,10,http://localhost:28000/api/products,338,0,2
+1797218138043,485,POST /api/products,201,Created,Utilisateurs virtuels 1-2,text,true,,247,245,10,10,http://localhost:28000/api/products,484,0,1
+1797218138063,605,POST /api/products,201,Created,Utilisateurs virtuels 1-6,text,true,,247,245,10,10,http://localhost:28000/api/products,605,0,2
+1797218138088,648,POST /api/products,201,Created,Utilisateurs virtuels 1-4,text,true,,247,245,10,10,http://localhost:28000/api/products,647,0,2
+1797218138111,736,POST /api/products,201,Created,Utilisateurs virtuels 1-5,text,true,,247,245,10,10,http://localhost:28000/api/products,735,0,2
+1797218138140,756,POST /api/products,201,Created,Utilisateurs virtuels 1-3,text,true,,247,245,10,10,http://localhost:28000/api/products,754,0,2
+1797218138171,784,POST /api/products,201,Created,Utilisateurs virtuels 1-7,text,true,,247,245,10,10,http://localhost:28000/api/products,783,0,2
+1797218138199,792,POST /api/products,201,Created,Utilisateurs virtuels 1-8,text,true,,247,245,10,10,http://localhost:28000/api/products,790,0,3
+1797218138228,822,POST /api/products,201,Created,Utilisateurs virtuels 1-9,text,true,,247,245,10,10,http://localhost:28000/api/products,821,0,1
+1797218138255,832,POST /api/products,201,Created,Utilisateurs virtuels 1-10,text,true,,247,245,10,10,http://localhost:28000/api/products,831,0,2
+1797218138359,784,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-1,text,true,,242,250,10,10,http://localhost:28000/api/products/34,783,0,2
+1797218138531,645,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-2,text,true,,242,250,10,10,http://localhost:28000/api/products/35,644,0,2
+1797218138671,537,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-6,text,true,,242,250,10,10,http://localhost:28000/api/products/36,537,0,1
+1797218138738,517,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-4,text,true,,242,250,10,10,http://localhost:28000/api/products/37,515,0,2
+1797218138849,433,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-5,text,true,,242,250,10,10,http://localhost:28000/api/products/38,432,0,2
+1797218138898,413,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-3,text,true,,242,250,10,10,http://localhost:28000/api/products/39,412,0,2
+1797218138957,391,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-7,text,true,,242,250,10,10,http://localhost:28000/api/products/40,389,0,2
+1797218138993,395,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-8,text,true,,242,250,10,10,http://localhost:28000/api/products/41,395,0,2
+1797218139052,493,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-9,text,true,,242,250,10,10,http://localhost:28000/api/products/42,489,0,2
+1797218139089,557,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-10,text,true,,242,250,10,10,http://localhost:28000/api/products/43,556,0,2
+1797218139144,626,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-1,,true,,140,215,10,10,http://localhost:28000/api/products/34,0,0,2
+1797218139178,746,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-2,,true,,140,215,10,10,http://localhost:28000/api/products/35,0,0,2
+1797218139210,826,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-6,,true,,140,215,10,10,http://localhost:28000/api/products/36,0,0,2
+1797218139256,919,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-4,,true,,140,215,10,10,http://localhost:28000/api/products/37,0,0,2
+1797218139283,1044,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-5,,true,,140,215,10,10,http://localhost:28000/api/products/38,0,0,2
+1797218139312,1190,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-3,,true,,140,215,10,10,http://localhost:28000/api/products/39,0,0,2
+1797218139349,1300,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-7,,true,,140,215,10,10,http://localhost:28000/api/products/40,0,0,3
+1797218139390,1339,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-8,,true,,140,215,10,10,http://localhost:28000/api/products/41,0,0,2
+1797218139546,1239,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-9,,true,,140,215,10,10,http://localhost:28000/api/products/42,0,0,2
+1797218139647,1208,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-10,,true,,140,215,10,10,http://localhost:28000/api/products/43,0,0,2
+1797218139771,1132,POST /api/products,201,Created,Utilisateurs virtuels 1-1,text,true,,247,245,10,10,http://localhost:28000/api/products,1132,0,2
+1797218139925,1057,POST /api/products,201,Created,Utilisateurs virtuels 1-2,text,true,,247,245,10,10,http://localhost:28000/api/products,1056,0,2
+1797218140038,1014,POST /api/products,201,Created,Utilisateurs virtuels 1-6,text,true,,247,245,10,10,http://localhost:28000/api/products,1012,0,2
+1797218140176,919,POST /api/products,201,Created,Utilisateurs virtuels 1-4,text,true,,247,245,10,10,http://localhost:28000/api/products,918,0,2
+1797218140328,865,POST /api/products,201,Created,Utilisateurs virtuels 1-5,text,true,,247,245,10,10,http://localhost:28000/api/products,864,0,2
+1797218140503,750,POST /api/products,201,Created,Utilisateurs virtuels 1-3,text,true,,247,245,10,10,http://localhost:28000/api/products,749,0,3
+1797218140651,682,POST /api/products,201,Created,Utilisateurs virtuels 1-7,text,true,,247,245,10,10,http://localhost:28000/api/products,682,0,3
+1797218140731,659,POST /api/products,201,Created,Utilisateurs virtuels 1-8,text,true,,247,245,10,10,http://localhost:28000/api/products,654,0,3
+1797218140787,731,POST /api/products,201,Created,Utilisateurs virtuels 1-9,text,true,,247,245,10,10,http://localhost:28000/api/products,730,0,7
+1797218140856,778,POST /api/products,201,Created,Utilisateurs virtuels 1-10,text,true,,247,245,10,10,http://localhost:28000/api/products,775,0,2
+1797218140906,782,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-1,text,true,,242,250,10,10,http://localhost:28000/api/products/44,781,0,4
+1797218140983,747,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-2,text,true,,242,250,10,10,http://localhost:28000/api/products/45,746,0,3
+1797218141054,724,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-6,text,true,,242,250,10,10,http://localhost:28000/api/products/46,720,0,3
+1797218141098,738,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-4,text,true,,242,250,10,10,http://localhost:28000/api/products/47,734,0,2
+1797218141195,710,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-5,text,true,,242,250,10,10,http://localhost:28000/api/products/48,709,0,2
+1797218141255,709,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-3,text,true,,242,250,10,10,http://localhost:28000/api/products/49,705,0,2
+1797218141336,729,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-7,text,true,,242,250,10,10,http://localhost:28000/api/products/50,728,0,2
+1797218141398,730,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-8,text,true,,242,250,10,10,http://localhost:28000/api/products/51,730,0,2
+1797218141520,734,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-9,text,true,,242,250,10,10,http://localhost:28000/api/products/52,724,0,3
+1797218141637,855,PUT /api/products/{id},200,OK,Utilisateurs virtuels 1-10,text,true,,242,250,10,10,http://localhost:28000/api/products/53,854,0,2
+1797218141688,955,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-1,,true,,140,215,9,9,http://localhost:28000/api/products/44,0,0,3
+1797218141731,1070,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-2,,true,,140,215,8,8,http://localhost:28000/api/products/45,0,0,2
+1797218141779,1130,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-6,,true,,140,215,7,7,http://localhost:28000/api/products/46,0,0,2
+1797218141837,1279,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-4,,true,,140,215,6,6,http://localhost:28000/api/products/47,0,0,3
+1797218141905,1431,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-5,,true,,140,215,5,5,http://localhost:28000/api/products/48,0,0,2
+1797218141965,1402,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-3,,true,,140,215,4,4,http://localhost:28000/api/products/49,0,0,2
+1797218142065,1347,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-7,,true,,140,215,3,3,http://localhost:28000/api/products/50,0,0,3
+1797218142129,1348,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-8,,true,,140,215,2,2,http://localhost:28000/api/products/51,0,0,2
+1797218142255,1280,DELETE /api/products/{id},204,No Content,Utilisateurs virtuels 1-9,,true,,140,215,1,1,http://localhost:28000/api/products/52,0,0,3

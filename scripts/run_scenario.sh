@@ -44,6 +44,7 @@ stats_pid=$!
 
 log "JMeter $name : $users utilisateurs, rampe ${ramp}s, duree ${duration}s, port $port"
 # chemins relatifs : evite les soucis d'encodage du dossier (accents, espaces) sous Windows
+jm_t0=$(date +%s)
 set +e
 "$JMETER" -n -t jmeter/testplan.jmx \
   -Jhost="$TARGET_HOST" -Jport="$port" -Jscenario="$scenario" \
@@ -53,6 +54,7 @@ set +e
   -l "$jtl" -j "$log_dir/jmeter_$name.log" > "$log_dir/jmeter_console_$name.txt" 2>&1
 jm_status=$?
 set -e
+jm_wall=$(( $(date +%s) - jm_t0 ))
 
 touch "$stop_file"
 wait "$stats_pid" 2>/dev/null || true
@@ -91,6 +93,10 @@ drain_s=$(( $(date +%s) - drain_start ))
 docker logs --since "$start_iso" "$container" > "$log_dir/app_$name.log" 2>&1 || true
 log_errors="$(grep -ciE '(^|[^a-z])(error|exception|fatal)' "$log_dir/app_$name.log" || true)"
 oom="$(docker inspect -f '{{.State.OOMKilled}}' "$container" 2>/dev/null || echo unknown)"
+# duree anormale (mise en veille de la machine, blocage de Docker...) : le test est a rejouer
+if [ "$jm_wall" -gt $(( duration + ramp + ${JMETER_OVERHEAD_MAX:-240} )) ]; then
+  echo "$name : JMeter a dure ${jm_wall}s pour ${duration}s prevus (mise en veille ?), test a rejouer" | tee -a "$log_dir/anomalies.txt" >&2
+fi
 if [ "$log_errors" != "0" ] || [ "$oom" = "true" ]; then
   echo "$name : $log_errors ligne(s) d'erreur dans les logs, OOMKilled=$oom" | tee -a "$log_dir/anomalies.txt" >&2
 fi
@@ -99,8 +105,8 @@ scripts/reset_db.sh > /dev/null
 
 if [ "${WARMUP:-0}" != "1" ]; then
   runs_csv="$res_dir/runs.csv"
-  [ -f "$runs_csv" ] || echo "name;framework;scenario;users;ramp;duration;run;start;end;rows_after;log_errors;oom_killed;drain_s" > "$runs_csv"
-  echo "$name;$fw;$scenario;$users;$ramp;$duration;$run;$start_iso;$end_iso;$rows_after;$log_errors;$oom;$drain_s" >> "$runs_csv"
+  [ -f "$runs_csv" ] || echo "name;framework;scenario;users;ramp;duration;run;start;end;rows_after;log_errors;oom_killed;drain_s;jmeter_wall_s" > "$runs_csv"
+  echo "$name;$fw;$scenario;$users;$ramp;$duration;$run;$start_iso;$end_iso;$rows_after;$log_errors;$oom;$drain_s;$jm_wall" >> "$runs_csv"
 
   if [ "${DASHBOARD:-1}" = "1" ]; then
     # -o exige un dossier vide ou inexistant (le sujet reutilise "reports" et echoue)

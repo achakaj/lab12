@@ -1,0 +1,676 @@
+2026-12-14 01:05:15,239 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-12-14 01:05:15,321 INFO o.a.j.JMeter: Loading user properties from: C:\Users\user\tools\apache-jmeter-5.6.3\bin\user.properties
+2026-12-14 01:05:15,322 INFO o.a.j.JMeter: Loading system properties from: C:\Users\user\tools\apache-jmeter-5.6.3\bin\system.properties
+2026-12-14 01:05:15,324 INFO o.a.j.JMeter: Setting JMeter property: host=localhost
+2026-12-14 01:05:15,324 INFO o.a.j.JMeter: Setting JMeter property: port=28080
+2026-12-14 01:05:15,325 INFO o.a.j.JMeter: Setting JMeter property: scenario=crud
+2026-12-14 01:05:15,325 INFO o.a.j.JMeter: Setting JMeter property: threads=200
+2026-12-14 01:05:15,325 INFO o.a.j.JMeter: Setting JMeter property: ramp=4
+2026-12-14 01:05:15,325 INFO o.a.j.JMeter: Setting JMeter property: duration=10
+2026-12-14 01:05:15,325 INFO o.a.j.JMeter: Setting JMeter property: pause=0
+2026-12-14 01:05:15,326 INFO o.a.j.JMeter: Setting JMeter property: cpulog=results/smoke/jmcpu_spring_crud_200_r1.csv
+2026-12-14 01:05:15,326 INFO o.a.j.JMeter: Setting JMeter property: jmeter.save.saveservice.output_format=csv
+2026-12-14 01:05:15,347 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-12-14 01:05:15,348 INFO o.a.j.JMeter: Version 5.6.3
+2026-12-14 01:05:15,351 INFO o.a.j.JMeter: java.version=21.0.13.1
+2026-12-14 01:05:15,351 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2026-12-14 01:05:15,351 INFO o.a.j.JMeter: os.name=Windows 11
+2026-12-14 01:05:15,351 INFO o.a.j.JMeter: os.arch=amd64
+2026-12-14 01:05:15,351 INFO o.a.j.JMeter: os.version=10.0
+2026-12-14 01:05:15,351 INFO o.a.j.JMeter: file.encoding=UTF-8
+2026-12-14 01:05:15,353 INFO o.a.j.JMeter: java.awt.headless=true
+2026-12-14 01:05:15,353 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-12-14 01:05:15,353 INFO o.a.j.JMeter: Available Processors =8
+2026-12-14 01:05:15,386 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-12-14 01:05:15,387 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-12-14 01:05:15,391 INFO o.a.j.JMeter: JMeterHome=C:\Users\user\tools\apache-jmeter-5.6.3
+2026-12-14 01:05:15,392 INFO o.a.j.JMeter: user.dir  =C:\Users\user\Desktop\random stuff\FST\M10 dévelopment backend\Labs\lab12
+2026-12-14 01:05:15,395 INFO o.a.j.JMeter: PWD       =C:\Users\user\Desktop\random stuff\FST\M10 dévelopment backend\Labs\lab12
+2026-12-14 01:05:15,624 INFO o.a.j.JMeter: IP: 192.168.11.108 Name: DESKTOP-NB7AL49 FullName: 192.168.11.108
+2026-12-14 01:05:15,713 INFO o.a.j.s.FileServer: Default base='C:\Users\user\Desktop\random stuff\FST\M10 dévelopment backend\Labs\lab12'
+2026-12-14 01:05:15,720 INFO o.a.j.s.FileServer: Set new base='C:\Users\user\Desktop\random stuff\FST\M10 dévelopment backend\Labs\lab12\jmeter'
+2026-12-14 01:05:17,003 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-12-14 01:05:17,136 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-12-14 01:05:17,151 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-12-14 01:05:17,182 INFO o.a.j.s.SaveService: Loading file: jmeter\testplan.jmx
+2026-12-14 01:05:17,857 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-14 01:05:17,857 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-14 01:05:17,857 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-14 01:05:17,858 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-14 01:05:17,858 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-12-14 01:05:17,858 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-12-14 01:05:18,001 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-12-14 01:05:18,095 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-12-14 01:05:18,097 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-12-14 01:05:18,097 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-12-14 01:05:18,110 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-12-14 01:05:18,111 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-12-14 01:05:19,435 INFO o.a.j.JMeter: Running test (1797210319435)
+2026-12-14 01:05:19,439 INFO o.a.j.e.StandardJMeterEngine: Starting setUp thread groups
+2026-12-14 01:05:19,441 INFO o.a.j.e.StandardJMeterEngine: Starting setUp ThreadGroup: 1 : Mesure CPU de JMeter 
+2026-12-14 01:05:19,441 INFO o.a.j.e.StandardJMeterEngine: Starting 1 threads for group Mesure CPU de JMeter.
+2026-12-14 01:05:19,441 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-12-14 01:05:19,442 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=1 ramp-up=0 delayedStart=false
+2026-12-14 01:05:19,456 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-12-14 01:05:19,456 INFO o.a.j.e.StandardJMeterEngine: Waiting for all setup thread groups to exit
+2026-12-14 01:05:19,476 INFO o.a.j.t.JMeterThread: Thread started: Mesure CPU de JMeter 1-1
+2026-12-14 01:05:24,158 INFO o.a.j.m.J.Thread de mesure CPU (propriete cpulog): mesure CPU JMeter vers results/smoke/jmcpu_spring_crud_200_r1.csv
+2026-12-14 01:05:24,158 INFO o.a.j.t.JMeterThread: Thread is done: Mesure CPU de JMeter 1-1
+2026-12-14 01:05:24,158 INFO o.a.j.t.JMeterThread: Thread finished: Mesure CPU de JMeter 1-1
+2026-12-14 01:05:24,159 INFO o.a.j.e.StandardJMeterEngine: All Setup Threads have ended
+2026-12-14 01:05:24,267 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Utilisateurs virtuels
+2026-12-14 01:05:24,268 INFO o.a.j.e.StandardJMeterEngine: Starting 200 threads for group Utilisateurs virtuels.
+2026-12-14 01:05:24,268 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-12-14 01:05:24,269 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=200 ramp-up=4 delayedStart=false
+2026-12-14 01:05:24,370 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-2
+2026-12-14 01:05:24,464 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-3
+2026-12-14 01:05:24,500 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-6
+2026-12-14 01:05:24,506 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-1
+2026-12-14 01:05:24,544 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-7
+2026-12-14 01:05:24,585 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-4
+2026-12-14 01:05:24,597 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-5
+2026-12-14 01:05:24,646 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-10
+2026-12-14 01:05:24,671 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-11
+2026-12-14 01:05:24,689 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-9
+2026-12-14 01:05:24,674 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-8
+2026-12-14 01:05:24,751 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-14
+2026-12-14 01:05:24,742 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-12
+2026-12-14 01:05:24,780 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-15
+2026-12-14 01:05:24,778 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-13
+2026-12-14 01:05:24,836 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-12-14 01:05:24,836 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-12-14 01:05:24,841 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-16
+2026-12-14 01:05:24,846 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-18
+2026-12-14 01:05:24,859 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-17
+2026-12-14 01:05:24,874 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-19
+2026-12-14 01:05:24,943 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-22
+2026-12-14 01:05:25,030 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-20
+2026-12-14 01:05:25,090 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-21
+2026-12-14 01:05:25,148 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-24
+2026-12-14 01:05:25,225 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-25
+2026-12-14 01:05:26,179 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-26
+2026-12-14 01:05:26,179 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-27
+2026-12-14 01:05:26,182 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-28
+2026-12-14 01:05:26,183 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-30
+2026-12-14 01:05:26,183 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-31
+2026-12-14 01:05:26,183 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-29
+2026-12-14 01:05:26,184 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-36
+2026-12-14 01:05:26,184 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-34
+2026-12-14 01:05:26,184 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-32
+2026-12-14 01:05:26,184 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-37
+2026-12-14 01:05:26,186 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-33
+2026-12-14 01:05:26,186 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-35
+2026-12-14 01:05:26,186 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-38
+2026-12-14 01:05:26,186 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-60
+2026-12-14 01:05:26,186 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-39
+2026-12-14 01:05:26,186 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-23
+2026-12-14 01:05:26,186 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-40
+2026-12-14 01:05:26,187 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-42
+2026-12-14 01:05:26,187 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-43
+2026-12-14 01:05:26,187 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-41
+2026-12-14 01:05:26,188 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-46
+2026-12-14 01:05:26,188 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-44
+2026-12-14 01:05:26,189 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-47
+2026-12-14 01:05:26,189 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-50
+2026-12-14 01:05:26,189 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-45
+2026-12-14 01:05:26,189 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-51
+2026-12-14 01:05:26,190 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-54
+2026-12-14 01:05:26,191 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-48
+2026-12-14 01:05:26,191 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-49
+2026-12-14 01:05:26,191 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-55
+2026-12-14 01:05:26,220 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-52
+2026-12-14 01:05:26,221 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-53
+2026-12-14 01:05:26,224 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-57
+2026-12-14 01:05:26,223 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-56
+2026-12-14 01:05:26,274 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = DESKTOP-NB7AL49
+2026-12-14 01:05:26,314 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-12-14 01:05:26,321 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-12-14 01:05:26,322 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-12-14 01:05:26,322 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-12-14 01:05:26,322 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-12-14 01:05:27,044 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-58
+2026-12-14 01:05:27,052 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-59
+2026-12-14 01:05:27,094 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-61
+2026-12-14 01:05:27,106 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-62
+2026-12-14 01:05:27,124 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-63
+2026-12-14 01:05:27,151 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-64
+2026-12-14 01:05:27,176 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-65
+2026-12-14 01:05:27,175 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-66
+2026-12-14 01:05:27,211 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-67
+2026-12-14 01:05:27,221 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-68
+2026-12-14 01:05:27,240 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-69
+2026-12-14 01:05:27,251 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-70
+2026-12-14 01:05:27,269 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-71
+2026-12-14 01:05:27,287 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-72
+2026-12-14 01:05:27,313 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-73
+2026-12-14 01:05:27,327 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-74
+2026-12-14 01:05:27,345 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-75
+2026-12-14 01:05:27,384 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-77
+2026-12-14 01:05:27,402 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-78
+2026-12-14 01:05:27,407 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-76
+2026-12-14 01:05:27,416 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-79
+2026-12-14 01:05:27,436 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-80
+2026-12-14 01:05:27,455 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-81
+2026-12-14 01:05:27,475 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-82
+2026-12-14 01:05:27,493 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-83
+2026-12-14 01:05:27,514 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-84
+2026-12-14 01:05:27,531 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-85
+2026-12-14 01:05:27,552 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-86
+2026-12-14 01:05:27,571 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-87
+2026-12-14 01:05:27,585 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-89
+2026-12-14 01:05:27,598 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-88
+2026-12-14 01:05:27,605 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-90
+2026-12-14 01:05:27,620 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-91
+2026-12-14 01:05:27,642 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-92
+2026-12-14 01:05:27,668 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-93
+2026-12-14 01:05:27,671 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-94
+2026-12-14 01:05:27,687 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-95
+2026-12-14 01:05:27,716 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-96
+2026-12-14 01:05:27,741 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-98
+2026-12-14 01:05:27,759 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-99
+2026-12-14 01:05:27,767 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-97
+2026-12-14 01:05:27,787 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-100
+2026-12-14 01:05:27,816 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-102
+2026-12-14 01:05:27,834 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-103
+2026-12-14 01:05:27,851 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-101
+2026-12-14 01:05:27,860 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-104
+2026-12-14 01:05:27,886 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-106
+2026-12-14 01:05:27,889 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-105
+2026-12-14 01:05:27,904 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-107
+2026-12-14 01:05:27,927 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-108
+2026-12-14 01:05:27,953 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-109
+2026-12-14 01:05:27,959 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-110
+2026-12-14 01:05:27,978 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-111
+2026-12-14 01:05:28,001 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-112
+2026-12-14 01:05:28,033 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-114
+2026-12-14 01:05:28,052 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-115
+2026-12-14 01:05:28,058 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-113
+2026-12-14 01:05:28,102 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-116
+2026-12-14 01:05:28,103 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-118
+2026-12-14 01:05:28,116 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-117
+2026-12-14 01:05:28,126 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-119
+2026-12-14 01:05:28,180 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-120
+2026-12-14 01:05:28,181 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-122
+2026-12-14 01:05:28,197 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-123
+2026-12-14 01:05:28,198 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-121
+2026-12-14 01:05:28,257 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-124
+2026-12-14 01:05:28,258 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-126
+2026-12-14 01:05:28,270 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-127
+2026-12-14 01:05:28,288 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-125
+2026-12-14 01:05:28,324 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-130
+2026-12-14 01:05:28,329 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-128
+2026-12-14 01:05:28,343 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-131
+2026-12-14 01:05:28,352 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-129
+2026-12-14 01:05:28,401 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-134
+2026-12-14 01:05:28,410 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-132
+2026-12-14 01:05:28,421 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-135
+2026-12-14 01:05:28,424 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-133
+2026-12-14 01:05:28,473 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-136
+2026-12-14 01:05:28,477 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-138
+2026-12-14 01:05:28,491 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-137
+2026-12-14 01:05:28,496 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-139
+2026-12-14 01:05:28,554 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-142
+2026-12-14 01:05:28,562 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-140
+2026-12-14 01:05:28,576 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-143
+2026-12-14 01:05:28,582 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-141
+2026-12-14 01:05:28,617 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-144
+2026-12-14 01:05:28,633 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-146
+2026-12-14 01:05:28,635 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-145
+2026-12-14 01:05:28,652 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-147
+2026-12-14 01:05:28,701 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-148
+2026-12-14 01:05:28,714 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-149
+2026-12-14 01:05:28,716 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-150
+2026-12-14 01:05:28,737 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-151
+2026-12-14 01:05:28,752 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-152
+2026-12-14 01:05:28,790 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-153
+2026-12-14 01:05:28,791 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-154
+2026-12-14 01:05:28,805 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-155
+2026-12-14 01:05:28,847 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-156
+2026-12-14 01:05:28,862 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-157
+2026-12-14 01:05:28,862 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-158
+2026-12-14 01:05:28,881 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-159
+2026-12-14 01:05:28,910 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-160
+2026-12-14 01:05:28,923 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-161
+2026-12-14 01:05:28,945 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-162
+2026-12-14 01:05:28,965 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-163
+2026-12-14 01:05:28,988 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-164
+2026-12-14 01:05:29,003 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-165
+2026-12-14 01:05:29,021 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-166
+2026-12-14 01:05:29,035 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-167
+2026-12-14 01:05:29,062 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-168
+2026-12-14 01:05:29,079 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-169
+2026-12-14 01:05:29,097 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-170
+2026-12-14 01:05:29,111 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-171
+2026-12-14 01:05:29,137 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-172
+2026-12-14 01:05:29,154 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-173
+2026-12-14 01:05:29,173 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-174
+2026-12-14 01:05:29,192 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-175
+2026-12-14 01:05:29,215 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-176
+2026-12-14 01:05:29,232 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-177
+2026-12-14 01:05:29,237 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-178
+2026-12-14 01:05:29,252 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-179
+2026-12-14 01:05:29,273 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-180
+2026-12-14 01:05:29,293 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-181
+2026-12-14 01:05:29,308 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-182
+2026-12-14 01:05:29,331 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-183
+2026-12-14 01:05:29,342 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-184
+2026-12-14 01:05:29,361 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-185
+2026-12-14 01:05:29,395 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-186
+2026-12-14 01:05:29,412 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-188
+2026-12-14 01:05:29,415 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-187
+2026-12-14 01:05:29,437 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-189
+2026-12-14 01:05:29,449 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-190
+2026-12-14 01:05:29,474 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-191
+2026-12-14 01:05:29,495 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-192
+2026-12-14 01:05:29,514 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-193
+2026-12-14 01:05:29,521 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-194
+2026-12-14 01:05:29,548 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-195
+2026-12-14 01:05:29,566 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-196
+2026-12-14 01:05:29,592 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-197
+2026-12-14 01:05:29,605 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-198
+2026-12-14 01:05:29,621 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-199
+2026-12-14 01:05:29,647 INFO o.a.j.t.JMeterThread: Thread started: Utilisateurs virtuels 1-200
+2026-12-14 01:05:30,453 INFO o.a.j.r.Summariser: summary +      3 in 00:00:11 =    0.3/s Avg:  3394 Min:  3153 Max:  3743 Err:     0 (0.00%) Active: 200 Started: 200 Finished: 0
+2026-12-14 01:05:34,368 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-20
+2026-12-14 01:05:34,369 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-20
+2026-12-14 01:05:34,475 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-22
+2026-12-14 01:05:34,475 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-22
+2026-12-14 01:05:34,544 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-48
+2026-12-14 01:05:34,545 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-48
+2026-12-14 01:05:34,557 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-27
+2026-12-14 01:05:34,558 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-33
+2026-12-14 01:05:34,559 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-27
+2026-12-14 01:05:34,559 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-33
+2026-12-14 01:05:34,645 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-6
+2026-12-14 01:05:34,645 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-6
+2026-12-14 01:05:34,771 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-15
+2026-12-14 01:05:34,771 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-15
+2026-12-14 01:05:34,858 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-47
+2026-12-14 01:05:34,858 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-47
+2026-12-14 01:05:35,088 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-52
+2026-12-14 01:05:35,089 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-52
+2026-12-14 01:05:35,233 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-44
+2026-12-14 01:05:35,233 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-44
+2026-12-14 01:05:35,261 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-1
+2026-12-14 01:05:35,262 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-1
+2026-12-14 01:05:35,340 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-166
+2026-12-14 01:05:35,341 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-166
+2026-12-14 01:05:35,446 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-46
+2026-12-14 01:05:35,446 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-46
+2026-12-14 01:05:35,657 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-42
+2026-12-14 01:05:35,659 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-42
+2026-12-14 01:05:35,679 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-149
+2026-12-14 01:05:35,680 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-149
+2026-12-14 01:05:35,742 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-25
+2026-12-14 01:05:35,743 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-25
+2026-12-14 01:05:35,843 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-3
+2026-12-14 01:05:35,843 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-3
+2026-12-14 01:05:35,851 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-43
+2026-12-14 01:05:35,852 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-43
+2026-12-14 01:05:35,962 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-117
+2026-12-14 01:05:35,963 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-117
+2026-12-14 01:05:36,150 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-57
+2026-12-14 01:05:36,152 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-57
+2026-12-14 01:05:36,234 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-37
+2026-12-14 01:05:36,234 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-37
+2026-12-14 01:05:36,448 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-4
+2026-12-14 01:05:36,449 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-4
+2026-12-14 01:05:36,568 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-139
+2026-12-14 01:05:36,571 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-139
+2026-12-14 01:05:36,860 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-10
+2026-12-14 01:05:36,861 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-10
+2026-12-14 01:05:36,959 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-51
+2026-12-14 01:05:36,960 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-51
+2026-12-14 01:05:37,079 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-2
+2026-12-14 01:05:37,080 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-2
+2026-12-14 01:05:37,137 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-127
+2026-12-14 01:05:37,138 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-127
+2026-12-14 01:05:37,269 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-31
+2026-12-14 01:05:37,270 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-31
+2026-12-14 01:05:37,356 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-30
+2026-12-14 01:05:37,357 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-30
+2026-12-14 01:05:37,464 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-14
+2026-12-14 01:05:37,466 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-14
+2026-12-14 01:05:37,583 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-55
+2026-12-14 01:05:37,584 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-55
+2026-12-14 01:05:37,941 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-28
+2026-12-14 01:05:37,941 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-28
+2026-12-14 01:05:37,954 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-60
+2026-12-14 01:05:37,954 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-60
+2026-12-14 01:05:38,114 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-62
+2026-12-14 01:05:38,115 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-62
+2026-12-14 01:05:38,257 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-56
+2026-12-14 01:05:38,258 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-56
+2026-12-14 01:05:38,323 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-45
+2026-12-14 01:05:38,325 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-45
+2026-12-14 01:05:38,404 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-26
+2026-12-14 01:05:38,405 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-26
+2026-12-14 01:05:38,578 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-35
+2026-12-14 01:05:38,579 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-35
+2026-12-14 01:05:38,645 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-133
+2026-12-14 01:05:38,646 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-133
+2026-12-14 01:05:38,695 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-70
+2026-12-14 01:05:38,695 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-70
+2026-12-14 01:05:38,796 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-36
+2026-12-14 01:05:38,796 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-36
+2026-12-14 01:05:38,848 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-8
+2026-12-14 01:05:38,849 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-8
+2026-12-14 01:05:39,152 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-12
+2026-12-14 01:05:39,154 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-157
+2026-12-14 01:05:39,154 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-12
+2026-12-14 01:05:39,154 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-157
+2026-12-14 01:05:39,474 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-29
+2026-12-14 01:05:39,474 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-29
+2026-12-14 01:05:39,474 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-144
+2026-12-14 01:05:39,475 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-144
+2026-12-14 01:05:39,571 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-140
+2026-12-14 01:05:39,571 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-140
+2026-12-14 01:05:39,653 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-126
+2026-12-14 01:05:39,656 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-126
+2026-12-14 01:05:39,766 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-88
+2026-12-14 01:05:39,767 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-88
+2026-12-14 01:05:40,039 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-170
+2026-12-14 01:05:40,040 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-170
+2026-12-14 01:05:40,149 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-11
+2026-12-14 01:05:40,150 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-11
+2026-12-14 01:05:40,251 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-152
+2026-12-14 01:05:40,252 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-152
+2026-12-14 01:05:40,262 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-108
+2026-12-14 01:05:40,263 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-108
+2026-12-14 01:05:40,355 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-64
+2026-12-14 01:05:40,357 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-64
+2026-12-14 01:05:40,492 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-82
+2026-12-14 01:05:40,494 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-82
+2026-12-14 01:05:40,497 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-121
+2026-12-14 01:05:40,499 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-121
+2026-12-14 01:05:40,546 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-171
+2026-12-14 01:05:40,547 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-171
+2026-12-14 01:05:40,631 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-9
+2026-12-14 01:05:40,631 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-9
+2026-12-14 01:05:40,737 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-137
+2026-12-14 01:05:40,737 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-34
+2026-12-14 01:05:40,738 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-34
+2026-12-14 01:05:40,738 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-137
+2026-12-14 01:05:40,850 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-50
+2026-12-14 01:05:40,851 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-50
+2026-12-14 01:05:40,933 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-116
+2026-12-14 01:05:40,934 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-116
+2026-12-14 01:05:41,031 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-132
+2026-12-14 01:05:41,032 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-132
+2026-12-14 01:05:41,138 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-78
+2026-12-14 01:05:41,139 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-78
+2026-12-14 01:05:41,152 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-72
+2026-12-14 01:05:41,154 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-72
+2026-12-14 01:05:41,354 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-128
+2026-12-14 01:05:41,355 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-130
+2026-12-14 01:05:41,355 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-128
+2026-12-14 01:05:41,356 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-130
+2026-12-14 01:05:41,433 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-160
+2026-12-14 01:05:41,433 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-160
+2026-12-14 01:05:41,540 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-85
+2026-12-14 01:05:41,541 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-85
+2026-12-14 01:05:41,562 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-79
+2026-12-14 01:05:41,563 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-79
+2026-12-14 01:05:41,570 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-7
+2026-12-14 01:05:41,570 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-7
+2026-12-14 01:05:41,836 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-123
+2026-12-14 01:05:41,837 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-123
+2026-12-14 01:05:41,869 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-154
+2026-12-14 01:05:41,870 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-154
+2026-12-14 01:05:41,962 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-18
+2026-12-14 01:05:41,962 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-18
+2026-12-14 01:05:42,056 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-21
+2026-12-14 01:05:42,056 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-21
+2026-12-14 01:05:42,057 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-5
+2026-12-14 01:05:42,058 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-5
+2026-12-14 01:05:42,650 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-125
+2026-12-14 01:05:42,652 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-125
+2026-12-14 01:05:42,669 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-151
+2026-12-14 01:05:42,670 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-151
+2026-12-14 01:05:42,791 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-95
+2026-12-14 01:05:42,791 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-95
+2026-12-14 01:05:42,909 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-86
+2026-12-14 01:05:42,910 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-86
+2026-12-14 01:05:43,133 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-156
+2026-12-14 01:05:43,134 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-156
+2026-12-14 01:05:43,167 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-77
+2026-12-14 01:05:43,167 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-91
+2026-12-14 01:05:43,167 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-77
+2026-12-14 01:05:43,170 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-91
+2026-12-14 01:05:43,170 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-155
+2026-12-14 01:05:43,171 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-155
+2026-12-14 01:05:43,287 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-169
+2026-12-14 01:05:43,288 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-169
+2026-12-14 01:05:43,381 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-111
+2026-12-14 01:05:43,382 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-111
+2026-12-14 01:05:43,643 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-63
+2026-12-14 01:05:43,645 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-63
+2026-12-14 01:05:43,726 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-54
+2026-12-14 01:05:43,726 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-54
+2026-12-14 01:05:43,761 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-177
+2026-12-14 01:05:43,763 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-177
+2026-12-14 01:05:44,045 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-141
+2026-12-14 01:05:44,047 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-141
+2026-12-14 01:05:44,095 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-39
+2026-12-14 01:05:44,097 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-39
+2026-12-14 01:05:44,159 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-16
+2026-12-14 01:05:44,160 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-16
+2026-12-14 01:05:44,225 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-67
+2026-12-14 01:05:44,226 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-67
+2026-12-14 01:05:44,261 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-96
+2026-12-14 01:05:44,262 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-96
+2026-12-14 01:05:44,495 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-38
+2026-12-14 01:05:44,495 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-38
+2026-12-14 01:05:44,645 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-168
+2026-12-14 01:05:44,646 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-168
+2026-12-14 01:05:44,860 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-80
+2026-12-14 01:05:44,861 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-80
+2026-12-14 01:05:44,926 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-81
+2026-12-14 01:05:44,927 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-81
+2026-12-14 01:05:44,974 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-61
+2026-12-14 01:05:44,975 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-61
+2026-12-14 01:05:44,994 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-99
+2026-12-14 01:05:44,995 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-99
+2026-12-14 01:05:45,048 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-98
+2026-12-14 01:05:45,049 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-98
+2026-12-14 01:05:45,124 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-97
+2026-12-14 01:05:45,126 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-97
+2026-12-14 01:05:45,222 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-69
+2026-12-14 01:05:45,223 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-69
+2026-12-14 01:05:45,268 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-173
+2026-12-14 01:05:45,269 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-173
+2026-12-14 01:05:45,284 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-172
+2026-12-14 01:05:45,285 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-172
+2026-12-14 01:05:45,342 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-167
+2026-12-14 01:05:45,343 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-167
+2026-12-14 01:05:45,362 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-115
+2026-12-14 01:05:45,363 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-115
+2026-12-14 01:05:45,432 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-19
+2026-12-14 01:05:45,433 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-19
+2026-12-14 01:05:45,450 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-92
+2026-12-14 01:05:45,451 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-92
+2026-12-14 01:05:45,976 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-66
+2026-12-14 01:05:45,977 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-66
+2026-12-14 01:05:46,051 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-17
+2026-12-14 01:05:46,052 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-17
+2026-12-14 01:05:46,120 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-159
+2026-12-14 01:05:46,121 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-159
+2026-12-14 01:05:46,149 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-114
+2026-12-14 01:05:46,150 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-114
+2026-12-14 01:05:46,156 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-24
+2026-12-14 01:05:46,156 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-24
+2026-12-14 01:05:46,337 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-161
+2026-12-14 01:05:46,338 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-161
+2026-12-14 01:05:46,342 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-106
+2026-12-14 01:05:46,342 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-32
+2026-12-14 01:05:46,342 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-32
+2026-12-14 01:05:46,342 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-106
+2026-12-14 01:05:46,536 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-142
+2026-12-14 01:05:46,538 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-142
+2026-12-14 01:05:46,605 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-120
+2026-12-14 01:05:46,607 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-120
+2026-12-14 01:05:46,642 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-163
+2026-12-14 01:05:46,643 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-163
+2026-12-14 01:05:46,734 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-113
+2026-12-14 01:05:46,735 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-113
+2026-12-14 01:05:46,771 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-94
+2026-12-14 01:05:46,772 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-94
+2026-12-14 01:05:46,847 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-49
+2026-12-14 01:05:46,847 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-49
+2026-12-14 01:05:46,961 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-200
+2026-12-14 01:05:46,963 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-200
+2026-12-14 01:05:47,268 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-145
+2026-12-14 01:05:47,270 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-145
+2026-12-14 01:05:47,445 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-109
+2026-12-14 01:05:47,446 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-109
+2026-12-14 01:05:47,529 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-187
+2026-12-14 01:05:47,530 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-187
+2026-12-14 01:05:47,755 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-119
+2026-12-14 01:05:47,756 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-119
+2026-12-14 01:05:47,782 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-107
+2026-12-14 01:05:47,783 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-107
+2026-12-14 01:05:47,841 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-68
+2026-12-14 01:05:47,842 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-68
+2026-12-14 01:05:48,170 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-182
+2026-12-14 01:05:48,170 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-182
+2026-12-14 01:05:48,309 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-41
+2026-12-14 01:05:48,310 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-75
+2026-12-14 01:05:48,310 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-41
+2026-12-14 01:05:48,310 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-158
+2026-12-14 01:05:48,311 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-75
+2026-12-14 01:05:48,311 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-158
+2026-12-14 01:05:48,328 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-122
+2026-12-14 01:05:48,329 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-122
+2026-12-14 01:05:48,537 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-53
+2026-12-14 01:05:48,538 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-53
+2026-12-14 01:05:48,668 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-150
+2026-12-14 01:05:48,669 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-150
+2026-12-14 01:05:48,784 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-176
+2026-12-14 01:05:48,784 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-147
+2026-12-14 01:05:48,785 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-176
+2026-12-14 01:05:48,785 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-147
+2026-12-14 01:05:48,849 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-134
+2026-12-14 01:05:48,849 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-134
+2026-12-14 01:05:48,953 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-190
+2026-12-14 01:05:48,955 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-190
+2026-12-14 01:05:48,970 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-183
+2026-12-14 01:05:48,971 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-183
+2026-12-14 01:05:49,019 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-178
+2026-12-14 01:05:49,020 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-178
+2026-12-14 01:05:49,023 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-87
+2026-12-14 01:05:49,023 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-58
+2026-12-14 01:05:49,024 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-87
+2026-12-14 01:05:49,024 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-58
+2026-12-14 01:05:49,354 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-146
+2026-12-14 01:05:49,356 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-146
+2026-12-14 01:05:49,388 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-138
+2026-12-14 01:05:49,388 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-138
+2026-12-14 01:05:49,454 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-89
+2026-12-14 01:05:49,454 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-198
+2026-12-14 01:05:49,455 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-198
+2026-12-14 01:05:49,455 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-89
+2026-12-14 01:05:49,639 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-101
+2026-12-14 01:05:49,641 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-101
+2026-12-14 01:05:49,743 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-136
+2026-12-14 01:05:49,744 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-136
+2026-12-14 01:05:49,746 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-100
+2026-12-14 01:05:49,747 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-100
+2026-12-14 01:05:49,791 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-84
+2026-12-14 01:05:49,793 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-84
+2026-12-14 01:05:49,824 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-104
+2026-12-14 01:05:49,825 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-104
+2026-12-14 01:05:50,048 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-112
+2026-12-14 01:05:50,048 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-112
+2026-12-14 01:05:50,132 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-148
+2026-12-14 01:05:50,133 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-148
+2026-12-14 01:05:50,143 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-118
+2026-12-14 01:05:50,143 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-118
+2026-12-14 01:05:50,250 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-40
+2026-12-14 01:05:50,251 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-40
+2026-12-14 01:05:50,286 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-105
+2026-12-14 01:05:50,287 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-105
+2026-12-14 01:05:50,320 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-74
+2026-12-14 01:05:50,321 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-74
+2026-12-14 01:05:50,472 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-174
+2026-12-14 01:05:50,473 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-174
+2026-12-14 01:05:50,731 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-59
+2026-12-14 01:05:50,732 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-59
+2026-12-14 01:05:50,735 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-76
+2026-12-14 01:05:50,735 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-76
+2026-12-14 01:05:50,827 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-102
+2026-12-14 01:05:50,827 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-164
+2026-12-14 01:05:50,828 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-164
+2026-12-14 01:05:50,830 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-102
+2026-12-14 01:05:51,037 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-110
+2026-12-14 01:05:51,038 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-165
+2026-12-14 01:05:51,038 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-110
+2026-12-14 01:05:51,038 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-165
+2026-12-14 01:05:51,120 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-23
+2026-12-14 01:05:51,121 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-23
+2026-12-14 01:05:51,124 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-179
+2026-12-14 01:05:51,125 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-179
+2026-12-14 01:05:51,225 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-103
+2026-12-14 01:05:51,225 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-103
+2026-12-14 01:05:51,428 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-124
+2026-12-14 01:05:51,429 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-124
+2026-12-14 01:05:51,438 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-153
+2026-12-14 01:05:51,439 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-153
+2026-12-14 01:05:51,726 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-143
+2026-12-14 01:05:51,728 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-143
+2026-12-14 01:05:51,801 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-162
+2026-12-14 01:05:51,802 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-162
+2026-12-14 01:05:51,929 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-83
+2026-12-14 01:05:51,930 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-65
+2026-12-14 01:05:51,930 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-83
+2026-12-14 01:05:51,930 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-65
+2026-12-14 01:05:51,955 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-135
+2026-12-14 01:05:51,956 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-185
+2026-12-14 01:05:51,956 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-185
+2026-12-14 01:05:51,957 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-135
+2026-12-14 01:05:52,012 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-175
+2026-12-14 01:05:52,014 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-175
+2026-12-14 01:05:52,136 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-71
+2026-12-14 01:05:52,137 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-71
+2026-12-14 01:05:52,321 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-184
+2026-12-14 01:05:52,322 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-184
+2026-12-14 01:05:52,365 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-90
+2026-12-14 01:05:52,366 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-90
+2026-12-14 01:05:52,647 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-180
+2026-12-14 01:05:52,648 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-180
+2026-12-14 01:05:52,743 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-73
+2026-12-14 01:05:52,744 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-73
+2026-12-14 01:05:52,855 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-93
+2026-12-14 01:05:52,857 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-93
+2026-12-14 01:05:52,942 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-197
+2026-12-14 01:05:52,943 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-197
+2026-12-14 01:05:53,062 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-192
+2026-12-14 01:05:53,063 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-192
+2026-12-14 01:05:53,121 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-196
+2026-12-14 01:05:53,123 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-196
+2026-12-14 01:05:53,251 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-129
+2026-12-14 01:05:53,253 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-129
+2026-12-14 01:05:53,356 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-188
+2026-12-14 01:05:53,357 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-188
+2026-12-14 01:05:53,431 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-189
+2026-12-14 01:05:53,432 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-189
+2026-12-14 01:05:53,518 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-199
+2026-12-14 01:05:53,521 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-199
+2026-12-14 01:05:53,717 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-194
+2026-12-14 01:05:53,718 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-194
+2026-12-14 01:05:53,854 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-181
+2026-12-14 01:05:53,855 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-181
+2026-12-14 01:05:53,936 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-193
+2026-12-14 01:05:53,936 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-186
+2026-12-14 01:05:53,937 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-186
+2026-12-14 01:05:53,938 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-193
+2026-12-14 01:05:53,952 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-131
+2026-12-14 01:05:53,953 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-131
+2026-12-14 01:05:54,026 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-13
+2026-12-14 01:05:54,028 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-13
+2026-12-14 01:05:54,041 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-191
+2026-12-14 01:05:54,042 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-191
+2026-12-14 01:05:54,139 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Utilisateurs virtuels 1-195
+2026-12-14 01:05:54,140 INFO o.a.j.t.JMeterThread: Thread finished: Utilisateurs virtuels 1-195
+2026-12-14 01:05:54,141 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-12-14 01:05:54,152 INFO o.a.j.r.Summariser: summary +    222 in 00:00:24 =    9.4/s Avg: 15083 Min:  1990 Max: 27373 Err:     0 (0.00%) Active: 0 Started: 200 Finished: 200
+2026-12-14 01:05:54,153 INFO o.a.j.r.Summariser: summary =    225 in 00:00:35 =    6.5/s Avg: 14927 Min:  1990 Max: 27373 Err:     0 (0.00%)

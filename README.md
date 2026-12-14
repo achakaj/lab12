@@ -13,13 +13,18 @@ sur une machine calme.
 ```bash
 cp .env.example .env          # puis remplacer les CHANGE_ME (mots de passe, clé Laravel)
 ./scripts/run_all.sh          # protocole complet : durées du sujet, 3 répétitions (environ 4 h)
-QUICK=1 ./scripts/run_all.sh  # test de fumée (environ 15 min)
+QUICK=1 ./scripts/run_all.sh  # test de fumée (plus d'une heure sur ma machine chargée)
 ```
 
 `run_all.sh` construit les images, démarre MySQL et les trois API, vérifie que les trois renvoient exactement
 le même JSON, puis enchaîne les tests (une seule API démarrée à la fois), agrège les résultats et produit les
 tableaux et graphiques. Variables utiles : `REPEATS=1` pour une seule série, `FRAMEWORKS="spring express"`,
 `SCENARIOS=read`, `ARTISAN=0` pour sauter la série "artisan serve", `COOLDOWN=60`.
+
+La machine ne doit pas se mettre en veille pendant le protocole (un de mes passages a été faussé par une mise en
+veille). Sous Windows, `run_all.sh` lance `scripts/keep_awake.ps1` qui bloque la veille tant qu'il tourne ;
+sous Linux, lancer `systemd-inhibit ./scripts/run_all.sh`. Un test dont la durée réelle dépasse nettement la
+durée prévue est signalé dans `logs/<mode>/anomalies.txt` et doit être rejoué.
 
 Pour régénérer le rapport après un run complet :
 
@@ -48,7 +53,7 @@ lab12/
   results/           .jtl, docker stats, CPU de JMeter, summary.csv (results/full ignoré par git)
   reports/           tableaux de bord HTML JMeter (un dossier vide par exécution, ignorés par git)
   logs/              logs JMeter et logs des API par exécution
-  docs/              RAPPORT.md, RAPPORT.pdf, tableaux et graphiques générés
+  docs/              RAPPORT.md, RAPPORT.pdf, tableaux et graphiques produits par les scripts
 ```
 
 ## Ports et fichier .env

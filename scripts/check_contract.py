@@ -69,7 +69,7 @@ def check_product(obj, problems, where):
         problems.append(f"{where}: created_at hors format ISO UTC ({obj.get('created_at')!r})")
 
 
-def mask_generated(obj):
+def masquer_valeurs_serveur(obj):
     if isinstance(obj, dict) and "id" in obj and "created_at" in obj:
         obj = dict(obj)
         obj["id"] = "<id>"
@@ -102,7 +102,7 @@ def run_sequence(base, problems, name):
 
     status, created = call(base, "POST", "/api/products", {"name": "Contrat", "price": 12.34})
     check_product(created, problems, f"{name} POST valide")
-    results["POST valide"] = (status, mask_generated(created))
+    results["POST valide"] = (status, masquer_valeurs_serveur(created))
     new_id = created.get("id") if isinstance(created, dict) else None
     if new_id is None:
         problems.append(f"{name}: POST valide sans id, sequence CRUD interrompue")
@@ -110,10 +110,10 @@ def run_sequence(base, problems, name):
 
     status, body = call(base, "PUT", f"/api/products/{new_id}", {"name": "Contrat modifie", "price": 20.0})
     check_product(body, problems, f"{name} PUT")
-    results["PUT valide"] = (status, mask_generated(body))
+    results["PUT valide"] = (status, masquer_valeurs_serveur(body))
     results["PUT invalide"] = call(base, "PUT", f"/api/products/{new_id}", {"name": "", "price": 5})
     status, body = call(base, "GET", f"/api/products/{new_id}")
-    results["GET apres PUT"] = (status, mask_generated(body))
+    results["GET apres PUT"] = (status, masquer_valeurs_serveur(body))
     results["DELETE"] = call(base, "DELETE", f"/api/products/{new_id}")
     results["DELETE deja supprime"] = call(base, "DELETE", f"/api/products/{new_id}")
     results["GET apres DELETE"] = call(base, "GET", f"/api/products/{new_id}")

@@ -28,6 +28,15 @@ ARTISAN="${ARTISAN:-1}"
 ALL_APPS=(spring express laravel)
 
 mkdir -p "results/$MODE" "logs/$MODE" "reports/$MODE"
+
+# Empeche la mise en veille pendant le protocole (Windows) : un passage smoke a ete fausse par
+# une mise en veille. Sous Linux : lancer "systemd-inhibit ./scripts/run_all.sh".
+awake_stop="results/$MODE/.stop_awake"
+rm -f "$awake_stop"
+if command -v powershell.exe > /dev/null 2>&1; then
+  powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/keep_awake.ps1 "$awake_stop" > /dev/null 2>&1 &
+fi
+trap 'touch "$awake_stop"' EXIT
 log "mode $MODE, niveaux [$LEVELS], $REPEATS repetition(s), echauffement ${WARMUP_DURATION}s, pause ${COOLDOWN}s"
 
 scripts/machine_info.sh "results/$MODE/machine.txt"

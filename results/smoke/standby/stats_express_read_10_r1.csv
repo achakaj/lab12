@@ -1,0 +1,7 @@
+timestamp;container;cpu%;memusage;memperc;netio;blockio
+2026-12-14T01:07:50Z;express_app;14.96%;26.94MiB / 512MiB;5.26%;166kB / 160kB;3.29MB / 0B
+2026-12-14T01:07:50Z;mysql_lab;2.15%;334.3MiB / 1GiB;32.64%;10.8MB / 12.5MB;4.55MB / 1.09GB
+2026-12-14T01:08:01Z;express_app;0.00%;21.89MiB / 512MiB;4.28%;166kB / 161kB;3.29MB / 0B
+2026-12-14T01:08:01Z;mysql_lab;4.65%;334.2MiB / 1GiB;32.63%;10.8MB / 12.5MB;4.55MB / 1.09GB
+2026-12-14T01:08:13Z;express_app;0.00%;25.18MiB / 512MiB;4.92%;286kB / 274kB;3.42MB / 0B
+2026-12-14T01:08:13Z;mysql_lab;0.95%;333.7MiB / 1GiB;32.59%;10.8MB / 12.6MB;4.55MB / 1.09GB

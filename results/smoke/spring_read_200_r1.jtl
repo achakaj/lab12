@@ -1,0 +1,512 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1797209903297,1931,GET /api/products,200,,Utilisateurs virtuels 1-18,text,true,,407,190,124,125,http://localhost:28080/api/products,1912,0,89
+1797209903320,1961,GET /api/products,200,,Utilisateurs virtuels 1-52,text,true,,407,190,127,127,http://localhost:28080/api/products,1921,0,65
+1797209903275,2300,GET /api/products,200,,Utilisateurs virtuels 1-5,text,true,,407,190,143,143,http://localhost:28080/api/products,2300,0,128
+1797209903273,2317,GET /api/products,200,,Utilisateurs virtuels 1-14,text,true,,407,190,143,143,http://localhost:28080/api/products,2151,0,112
+1797209903277,2382,GET /api/products,200,,Utilisateurs virtuels 1-4,text,true,,407,190,147,147,http://localhost:28080/api/products,2332,0,107
+1797209903296,2378,GET /api/products,200,,Utilisateurs virtuels 1-7,text,true,,407,190,147,147,http://localhost:28080/api/products,2378,0,90
+1797209903297,2387,GET /api/products,200,,Utilisateurs virtuels 1-2,text,true,,407,190,147,147,http://localhost:28080/api/products,2387,0,87
+1797209903290,2471,GET /api/products,200,,Utilisateurs virtuels 1-31,text,true,,407,190,151,151,http://localhost:28080/api/products,2392,0,98
+1797209903421,2653,GET /api/products,200,,Utilisateurs virtuels 1-38,text,true,,407,190,167,167,http://localhost:28080/api/products,2503,0,4
+1797209903276,2812,GET /api/products,200,,Utilisateurs virtuels 1-23,text,true,,407,190,168,168,http://localhost:28080/api/products,2812,0,108
+1797209903279,2906,GET /api/products,200,,Utilisateurs virtuels 1-10,text,true,,407,190,172,172,http://localhost:28080/api/products,2906,0,107
+1797209903277,3018,GET /api/products,200,,Utilisateurs virtuels 1-13,text,true,,407,190,179,179,http://localhost:28080/api/products,3018,0,127
+1797209905283,1112,GET /api/products,200,,Utilisateurs virtuels 1-52,text,true,,407,190,183,183,http://localhost:28080/api/products,1112,0,0
+1797209905578,819,GET /api/products,200,,Utilisateurs virtuels 1-5,text,true,,407,190,183,183,http://localhost:28080/api/products,818,0,0
+1797209903356,3047,GET /api/products,200,,Utilisateurs virtuels 1-35,text,true,,407,190,183,183,http://localhost:28080/api/products,3046,0,30
+1797209903297,3105,GET /api/products,200,,Utilisateurs virtuels 1-29,text,true,,407,190,183,183,http://localhost:28080/api/products,3105,0,102
+1797209903275,3287,GET /api/products,200,,Utilisateurs virtuels 1-20,text,true,,407,190,191,191,http://localhost:28080/api/products,3286,0,124
+1797209903275,3605,GET /api/products,200,,Utilisateurs virtuels 1-21,text,true,,407,190,200,200,http://localhost:28080/api/products,3020,0,119
+1797209903277,3618,GET /api/products,200,,Utilisateurs virtuels 1-11,text,true,,407,190,200,200,http://localhost:28080/api/products,3618,0,115
+1797209903297,3704,GET /api/products,200,,Utilisateurs virtuels 1-27,text,true,,407,190,200,200,http://localhost:28080/api/products,3704,0,92
+1797209903275,3987,GET /api/products,200,,Utilisateurs virtuels 1-9,text,true,,407,190,200,200,http://localhost:28080/api/products,3894,0,122
+1797209903297,3988,GET /api/products,200,,Utilisateurs virtuels 1-15,text,true,,407,190,200,200,http://localhost:28080/api/products,3977,0,88
+1797209903273,4090,GET /api/products,200,,Utilisateurs virtuels 1-3,text,true,,407,190,200,200,http://localhost:28080/api/products,4090,0,119
+1797209903294,4085,GET /api/products,200,,Utilisateurs virtuels 1-16,text,true,,407,190,200,200,http://localhost:28080/api/products,4026,0,111
+1797209903297,4374,GET /api/products,200,,Utilisateurs virtuels 1-19,text,true,,407,190,200,200,http://localhost:28080/api/products,4370,0,97
+1797209903275,4483,GET /api/products,200,,Utilisateurs virtuels 1-12,text,true,,407,190,200,200,http://localhost:28080/api/products,4483,0,125
+1797209905016,2761,GET /api/products,200,,Utilisateurs virtuels 1-114,text,true,,407,190,200,200,http://localhost:28080/api/products,2473,0,3
+1797209905686,2096,GET /api/products,200,,Utilisateurs virtuels 1-2,text,true,,407,190,200,200,http://localhost:28080/api/products,2077,0,0
+1797209906404,1439,GET /api/products,200,,Utilisateurs virtuels 1-29,text,true,,407,190,200,200,http://localhost:28080/api/products,1412,0,0
+1797209903296,4673,GET /api/products,200,,Utilisateurs virtuels 1-22,text,true,,407,190,200,200,http://localhost:28080/api/products,4599,0,96
+1797209903275,4722,GET /api/products,200,,Utilisateurs virtuels 1-1,text,true,,407,190,200,200,http://localhost:28080/api/products,4717,0,126
+1797209906090,2106,GET /api/products,200,,Utilisateurs virtuels 1-23,text,true,,407,190,200,200,http://localhost:28080/api/products,2106,0,0
+1797209903299,5012,GET /api/products,200,,Utilisateurs virtuels 1-34,text,true,,407,190,200,200,http://localhost:28080/api/products,5012,0,94
+1797209903273,5146,GET /api/products,200,,Utilisateurs virtuels 1-8,text,true,,407,190,200,200,http://localhost:28080/api/products,5146,0,132
+1797209904811,3609,GET /api/products,200,,Utilisateurs virtuels 1-103,text,true,,407,190,200,200,http://localhost:28080/api/products,3609,0,2
+1797209907365,1124,GET /api/products,200,,Utilisateurs virtuels 1-3,text,true,,407,190,200,200,http://localhost:28080/api/products,1123,0,0
+1797209903279,5620,GET /api/products,200,,Utilisateurs virtuels 1-32,text,true,,407,190,200,200,http://localhost:28080/api/products,5620,0,124
+1797209903297,5779,GET /api/products,200,,Utilisateurs virtuels 1-6,text,true,,407,190,200,200,http://localhost:28080/api/products,5779,0,91
+1797209904593,4488,GET /api/products,200,,Utilisateurs virtuels 1-112,text,true,,407,190,200,200,http://localhost:28080/api/products,4488,0,9
+1797209905619,3561,GET /api/products,200,,Utilisateurs virtuels 1-144,text,true,,407,190,200,200,http://localhost:28080/api/products,3349,0,1
+1797209905575,3610,GET /api/products,200,,Utilisateurs virtuels 1-143,text,true,,407,190,200,200,http://localhost:28080/api/products,3517,0,2
+1797209904778,4490,GET /api/products,200,,Utilisateurs virtuels 1-100,text,true,,407,190,200,200,http://localhost:28080/api/products,4490,0,3
+1797209903286,6343,GET /api/products,200,,Utilisateurs virtuels 1-24,text,true,,407,190,200,200,http://localhost:28080/api/products,6343,0,117
+1797209903296,6369,GET /api/products,200,,Utilisateurs virtuels 1-28,text,true,,407,190,200,200,http://localhost:28080/api/products,6366,0,102
+1797209904177,5592,GET /api/products,200,,Utilisateurs virtuels 1-69,text,true,,407,190,200,200,http://localhost:28080/api/products,5592,0,2
+1797209903285,6597,GET /api/products,200,,Utilisateurs virtuels 1-26,text,true,,407,190,200,200,http://localhost:28080/api/products,6507,0,105
+1797209903974,6256,GET /api/products,200,,Utilisateurs virtuels 1-59,text,true,,407,190,200,200,http://localhost:28080/api/products,6251,0,4
+1797209903932,6350,GET /api/products,200,,Utilisateurs virtuels 1-56,text,true,,407,190,200,200,http://localhost:28080/api/products,6350,0,2
+1797209904326,6061,GET /api/products,200,,Utilisateurs virtuels 1-77,text,true,,407,190,200,200,http://localhost:28080/api/products,6061,0,2
+1797209905645,4890,GET /api/products,200,,Utilisateurs virtuels 1-145,text,true,,407,190,200,200,http://localhost:28080/api/products,4890,0,4
+1797209904659,5982,GET /api/products,200,,Utilisateurs virtuels 1-95,text,true,,407,190,200,200,http://localhost:28080/api/products,5982,0,3
+1797209903807,6854,GET /api/products,200,,Utilisateurs virtuels 1-50,text,true,,407,190,200,200,http://localhost:28080/api/products,6854,0,6
+1797209904437,6346,GET /api/products,200,,Utilisateurs virtuels 1-83,text,true,,407,190,200,200,http://localhost:28080/api/products,5773,0,2
+1797209905726,5058,GET /api/products,200,,Utilisateurs virtuels 1-149,text,true,,407,190,200,200,http://localhost:28080/api/products,5058,0,2
+1797209903998,6856,GET /api/products,200,,Utilisateurs virtuels 1-60,text,true,,407,190,200,200,http://localhost:28080/api/products,6856,0,4
+1797209904794,6233,GET /api/products,200,,Utilisateurs virtuels 1-101,text,true,,407,190,200,200,http://localhost:28080/api/products,6232,0,1
+1797209905735,5459,GET /api/products,200,,Utilisateurs virtuels 1-151,text,true,,407,190,200,200,http://localhost:28080/api/products,5459,0,2
+1797209904050,7487,GET /api/products,200,,Utilisateurs virtuels 1-62,text,true,,407,190,200,200,http://localhost:28080/api/products,7487,0,2
+1797209904074,7592,GET /api/products,200,,Utilisateurs virtuels 1-64,text,true,,407,190,200,200,http://localhost:28080/api/products,7592,0,2
+1797209905381,6331,GET /api/products,200,,Utilisateurs virtuels 1-133,text,true,,407,190,200,200,http://localhost:28080/api/products,6331,0,2
+1797209903698,8305,GET /api/products,200,,Utilisateurs virtuels 1-47,text,true,,407,190,200,200,http://localhost:28080/api/products,8304,0,2
+1797209905562,6453,GET /api/products,200,,Utilisateurs virtuels 1-141,text,true,,407,190,200,200,http://localhost:28080/api/products,6436,0,2
+1797209904649,7366,GET /api/products,200,,Utilisateurs virtuels 1-94,text,true,,407,190,200,200,http://localhost:28080/api/products,7366,0,2
+1797209905875,6426,GET /api/products,200,,Utilisateurs virtuels 1-158,text,true,,407,190,200,200,http://localhost:28080/api/products,6426,0,4
+1797209903296,9019,GET /api/products,200,,Utilisateurs virtuels 1-25,text,true,,407,190,200,200,http://localhost:28080/api/products,8702,0,103
+1797209909666,2721,GET /api/products,200,,Utilisateurs virtuels 1-28,text,true,,407,190,200,200,http://localhost:28080/api/products,2706,0,0
+1797209903567,8841,GET /api/products,200,,Utilisateurs virtuels 1-43,text,true,,407,190,199,199,http://localhost:28080/api/products,8841,0,2
+1797209905397,7312,GET /api/products,200,,Utilisateurs virtuels 1-134,text,true,,407,190,198,198,http://localhost:28080/api/products,7016,0,9
+1797209905676,7085,GET /api/products,200,,Utilisateurs virtuels 1-7,text,true,,407,190,197,197,http://localhost:28080/api/products,7085,0,0
+1797209905082,7679,GET /api/products,200,,Utilisateurs virtuels 1-117,text,true,,407,190,197,197,http://localhost:28080/api/products,7679,0,4
+1797209903285,9507,GET /api/products,200,,Utilisateurs virtuels 1-49,text,true,,407,190,195,195,http://localhost:28080/api/products,9506,0,122
+1797209904968,8018,GET /api/products,200,,Utilisateurs virtuels 1-111,text,true,,407,190,194,194,http://localhost:28080/api/products,8018,0,2
+1797209903741,9520,GET /api/products,200,,Utilisateurs virtuels 1-45,text,true,,407,190,193,193,http://localhost:28080/api/products,9433,0,2
+1797209908488,4807,GET /api/products,200,,Utilisateurs virtuels 1-3,text,true,,407,190,192,192,http://localhost:28080/api/products,4807,0,0
+1797209905317,8062,GET /api/products,200,,Utilisateurs virtuels 1-129,text,true,,407,190,191,191,http://localhost:28080/api/products,7444,0,2
+1797209904887,8579,GET /api/products,200,,Utilisateurs virtuels 1-107,text,true,,407,190,190,190,http://localhost:28080/api/products,8579,0,2
+1797209904714,8934,GET /api/products,200,,Utilisateurs virtuels 1-98,text,true,,407,190,189,189,http://localhost:28080/api/products,8934,0,6
+1797209905476,8210,GET /api/products,200,,Utilisateurs virtuels 1-138,text,true,,407,190,188,188,http://localhost:28080/api/products,8210,0,13
+1797209903883,10053,GET /api/products,200,,Utilisateurs virtuels 1-54,text,true,,407,190,187,187,http://localhost:28080/api/products,10049,0,3
+1797209904710,9265,GET /api/products,200,,Utilisateurs virtuels 1-96,text,true,,407,190,186,186,http://localhost:28080/api/products,9264,0,2
+1797209903679,10296,GET /api/products,200,,Utilisateurs virtuels 1-46,text,true,,407,190,186,186,http://localhost:28080/api/products,10295,0,2
+1797209910239,3817,GET /api/products,200,,Utilisateurs virtuels 1-59,text,true,,407,190,184,184,http://localhost:28080/api/products,3757,0,0
+1797209906109,8043,GET /api/products,200,,Utilisateurs virtuels 1-169,text,true,,407,190,183,183,http://localhost:28080/api/products,8043,0,11
+1797209906187,8579,GET /api/products,200,,Utilisateurs virtuels 1-10,text,true,,407,190,182,182,http://localhost:28080/api/products,8193,0,0
+1797209904024,10773,GET /api/products,200,,Utilisateurs virtuels 1-61,text,true,,407,190,181,181,http://localhost:28080/api/products,10772,0,2
+1797209905661,9403,GET /api/products,200,,Utilisateurs virtuels 1-4,text,true,,407,190,180,180,http://localhost:28080/api/products,9403,0,0
+1797209904225,10962,GET /api/products,200,,Utilisateurs virtuels 1-72,text,true,,407,190,179,179,http://localhost:28080/api/products,10854,0,2
+1797209908420,6957,GET /api/products,200,,Utilisateurs virtuels 1-103,text,true,,407,190,178,178,http://localhost:28080/api/products,6307,0,0
+1797209904911,10627,GET /api/products,200,,Utilisateurs virtuels 1-108,text,true,,407,190,177,177,http://localhost:28080/api/products,10627,0,6
+1797209903590,12045,GET /api/products,200,,Utilisateurs virtuels 1-40,text,true,,407,190,176,176,http://localhost:28080/api/products,12045,0,3
+1797209909630,6026,GET /api/products,200,,Utilisateurs virtuels 1-24,text,true,,407,190,175,175,http://localhost:28080/api/products,5908,0,0
+1797209909185,6483,GET /api/products,200,,Utilisateurs virtuels 1-143,text,true,,407,190,174,174,http://localhost:28080/api/products,6483,0,0
+1797209907971,8177,GET /api/products,200,,Utilisateurs virtuels 1-22,text,true,,407,190,173,173,http://localhost:28080/api/products,8177,0,0
+1797209905361,10816,GET /api/products,200,,Utilisateurs virtuels 1-132,text,true,,407,190,172,172,http://localhost:28080/api/products,10816,0,2
+1797209905449,10797,GET /api/products,200,,Utilisateurs virtuels 1-137,text,true,,407,190,171,171,http://localhost:28080/api/products,10796,0,2
+1797209904651,11597,GET /api/products,200,,Utilisateurs virtuels 1-93,text,true,,407,190,170,170,http://localhost:28080/api/products,11595,0,16
+1797209906404,9889,GET /api/products,200,,Utilisateurs virtuels 1-35,text,true,,407,190,169,169,http://localhost:28080/api/products,9889,0,0
+1797209904423,11970,GET /api/products,200,,Utilisateurs virtuels 1-80,text,true,,407,190,168,168,http://localhost:28080/api/products,11970,0,4
+1797209903861,12886,GET /api/products,200,,Utilisateurs virtuels 1-53,text,true,,407,190,167,167,http://localhost:28080/api/products,12886,0,13
+1797209905343,11565,GET /api/products,200,,Utilisateurs virtuels 1-131,text,true,,407,190,166,166,http://localhost:28080/api/products,11565,0,2
+1797209903947,13044,GET /api/products,200,,Utilisateurs virtuels 1-57,text,true,,407,190,165,165,http://localhost:28080/api/products,13016,0,3
+1797209904863,12198,GET /api/products,200,,Utilisateurs virtuels 1-105,text,true,,407,190,164,164,http://localhost:28080/api/products,12151,0,6
+1797209903635,13449,GET /api/products,200,,Utilisateurs virtuels 1-41,text,true,,407,190,163,163,http://localhost:28080/api/products,13449,0,18
+1797209904112,13027,GET /api/products,200,,Utilisateurs virtuels 1-66,text,true,,407,190,162,162,http://localhost:28080/api/products,13011,0,2
+1797209905626,11666,GET /api/products,200,,Utilisateurs virtuels 1-146,text,true,,407,190,161,161,http://localhost:28080/api/products,11581,0,2
+1797209903513,13824,GET /api/products,200,,Utilisateurs virtuels 1-36,text,true,,407,190,160,160,http://localhost:28080/api/products,13501,0,3
+1797209905265,12072,GET /api/products,200,,Utilisateurs virtuels 1-127,text,true,,407,190,160,160,http://localhost:28080/api/products,12072,0,3
+1797209905543,11915,GET /api/products,200,,Utilisateurs virtuels 1-140,text,true,,407,190,158,158,http://localhost:28080/api/products,11915,0,2
+1797209904932,12529,GET /api/products,200,,Utilisateurs virtuels 1-109,text,true,,407,190,157,157,http://localhost:28080/api/products,12528,0,2
+1797209904878,12588,GET /api/products,200,,Utilisateurs virtuels 1-106,text,true,,407,190,156,156,http://localhost:28080/api/products,12588,0,4
+1797209905239,14765,GET /api/products,200,,Utilisateurs virtuels 1-126,text,true,,407,190,155,155,http://localhost:28080/api/products,14747,0,1
+1797209906027,14038,GET /api/products,200,,Utilisateurs virtuels 1-165,text,true,,407,190,154,154,http://localhost:28080/api/products,14038,0,12
+1797209903828,16250,GET /api/products,200,,Utilisateurs virtuels 1-51,text,true,,407,190,153,153,http://localhost:28080/api/products,16250,0,2
+1797209904158,15986,GET /api/products,200,,Utilisateurs virtuels 1-68,text,true,,407,190,152,152,http://localhost:28080/api/products,15983,0,4
+1797209903675,16665,GET /api/products,200,,Utilisateurs virtuels 1-44,text,true,,407,190,151,151,http://localhost:28080/api/products,16665,0,2
+1797209903961,16429,GET /api/products,200,,Utilisateurs virtuels 1-58,text,true,,407,190,150,150,http://localhost:28080/api/products,16418,0,6
+1797209904409,16031,GET /api/products,200,,Utilisateurs virtuels 1-82,text,true,,407,190,149,149,http://localhost:28080/api/products,16031,0,2
+1797209905949,14542,GET /api/products,200,,Utilisateurs virtuels 1-160,text,true,,407,190,148,148,http://localhost:28080/api/products,14542,0,4
+1797209905444,15211,GET /api/products,200,,Utilisateurs virtuels 1-135,text,true,,407,190,147,147,http://localhost:28080/api/products,15167,0,7
+1797209904793,16016,GET /api/products,200,,Utilisateurs virtuels 1-102,text,true,,407,190,146,146,http://localhost:28080/api/products,15983,0,3
+1797209905782,15046,GET /api/products,200,,Utilisateurs virtuels 1-152,text,true,,407,190,145,145,http://localhost:28080/api/products,15046,0,2
+1797209905182,15646,GET /api/products,200,,Utilisateurs virtuels 1-123,text,true,,407,190,145,145,http://localhost:28080/api/products,15646,0,2
+1797209906396,14729,GET /api/products,200,,Utilisateurs virtuels 1-52,text,true,,407,190,143,143,http://localhost:28080/api/products,14729,0,0
+1797209904581,16544,GET /api/products,200,,Utilisateurs virtuels 1-91,text,true,,407,190,143,143,http://localhost:28080/api/products,16544,0,2
+1797209904340,16915,GET /api/products,200,,Utilisateurs virtuels 1-78,text,true,,407,190,141,141,http://localhost:28080/api/products,16900,0,4
+1797209903922,17448,GET /api/products,200,,Utilisateurs virtuels 1-55,text,true,,407,190,140,140,http://localhost:28080/api/products,17448,0,4
+1797209904420,16950,GET /api/products,200,,Utilisateurs virtuels 1-81,text,true,,407,190,140,140,http://localhost:28080/api/products,16950,0,3
+1797209903454,18021,GET /api/products,200,,Utilisateurs virtuels 1-33,text,true,,407,190,138,138,http://localhost:28080/api/products,17554,0,5
+1797209904840,16635,GET /api/products,200,,Utilisateurs virtuels 1-104,text,true,,407,190,138,138,http://localhost:28080/api/products,16415,0,2
+1797209904129,17547,GET /api/products,200,,Utilisateurs virtuels 1-67,text,true,,407,190,136,136,http://localhost:28080/api/products,17547,0,5
+1797209906016,15822,GET /api/products,200,,Utilisateurs virtuels 1-164,text,true,,407,190,135,135,http://localhost:28080/api/products,15795,0,5
+1797209904488,17350,GET /api/products,200,,Utilisateurs virtuels 1-85,text,true,,407,190,135,135,http://localhost:28080/api/products,17350,0,2
+1797209906143,15695,GET /api/products,200,,Utilisateurs virtuels 1-171,text,true,,407,190,135,135,http://localhost:28080/api/products,15536,0,3
+1797209904505,17374,GET /api/products,200,,Utilisateurs virtuels 1-87,text,true,,407,190,132,132,http://localhost:28080/api/products,17374,0,7
+1797209906040,15860,GET /api/products,200,,Utilisateurs virtuels 1-166,text,true,,407,190,131,131,http://localhost:28080/api/products,15860,0,2
+1797209905900,16061,GET /api/products,200,,Utilisateurs virtuels 1-157,text,true,,407,190,130,130,http://localhost:28080/api/products,16061,0,2
+1797209911195,10878,GET /api/products,200,,Utilisateurs virtuels 1-151,text,true,,407,190,129,129,http://localhost:28080/api/products,10861,0,0
+1797209904741,17396,GET /api/products,200,,Utilisateurs virtuels 1-99,text,true,,407,190,128,128,http://localhost:28080/api/products,17396,0,4
+1797209912015,10273,GET /api/products,200,,Utilisateurs virtuels 1-141,text,true,,407,190,127,127,http://localhost:28080/api/products,10272,0,0
+1797209905812,16686,GET /api/products,200,,Utilisateurs virtuels 1-155,text,true,,407,190,126,126,http://localhost:28080/api/products,16686,0,2
+1797209909180,13750,GET /api/products,200,,Utilisateurs virtuels 1-144,text,true,,407,190,125,125,http://localhost:28080/api/products,13687,0,0
+1797209903776,19445,GET /api/products,200,,Utilisateurs virtuels 1-48,text,true,,407,190,124,124,http://localhost:28080/api/products,18485,0,4
+1797209906600,16678,GET /api/products,200,,Utilisateurs virtuels 1-193,text,true,,407,190,123,123,http://localhost:28080/api/products,16676,0,2
+1797209905012,18277,GET /api/products,200,,Utilisateurs virtuels 1-113,text,true,,407,190,122,122,http://localhost:28080/api/products,18264,0,2
+1797209903290,20131,GET /api/products,200,,Utilisateurs virtuels 1-17,text,true,,407,190,121,121,http://localhost:28080/api/products,20110,0,107
+1797209910783,12664,GET /api/products,200,,Utilisateurs virtuels 1-83,text,true,,407,190,120,120,http://localhost:28080/api/products,12491,0,0
+1797209905230,18219,GET /api/products,200,,Utilisateurs virtuels 1-125,text,true,,407,190,120,120,http://localhost:28080/api/products,18219,0,3
+1797209910661,12981,GET /api/products,200,,Utilisateurs virtuels 1-50,text,true,,407,190,118,118,http://localhost:28080/api/products,12981,0,0
+1797209905040,18603,GET /api/products,200,,Utilisateurs virtuels 1-115,text,true,,407,190,118,118,http://localhost:28080/api/products,18603,0,3
+1797209905544,18172,GET /api/products,200,,Utilisateurs virtuels 1-142,text,true,,407,190,116,116,http://localhost:28080/api/products,18172,0,2
+1797209904561,19237,GET /api/products,200,,Utilisateurs virtuels 1-88,text,true,,407,190,115,115,http://localhost:28080/api/products,19080,0,2
+1797209905292,18544,GET /api/products,200,,Utilisateurs virtuels 1-128,text,true,,407,190,114,114,http://localhost:28080/api/products,18423,0,7
+1797209906093,17743,GET /api/products,200,,Utilisateurs virtuels 1-168,text,true,,407,190,114,114,http://localhost:28080/api/products,17705,0,3
+1797209908196,15870,GET /api/products,200,,Utilisateurs virtuels 1-23,text,true,,407,190,112,112,http://localhost:28080/api/products,15870,0,0
+1797209905322,18806,GET /api/products,200,,Utilisateurs virtuels 1-130,text,true,,407,190,111,111,http://localhost:28080/api/products,18806,0,3
+1797209905236,18922,GET /api/products,200,,Utilisateurs virtuels 1-18,text,true,,407,190,110,110,http://localhost:28080/api/products,18922,0,0
+1797209906076,18201,GET /api/products,200,,Utilisateurs virtuels 1-38,text,true,,407,190,109,109,http://localhost:28080/api/products,18201,0,0
+1797209904734,19639,GET /api/products,200,,Utilisateurs virtuels 1-97,text,true,,407,190,108,108,http://localhost:28080/api/products,19639,0,15
+1797209904566,19813,GET /api/products,200,,Utilisateurs virtuels 1-90,text,true,,407,190,107,107,http://localhost:28080/api/products,19783,0,2
+1797209904490,19922,GET /api/products,200,,Utilisateurs virtuels 1-86,text,true,,407,190,106,106,http://localhost:28080/api/products,19922,0,2
+1797209905153,19481,GET /api/products,200,,Utilisateurs virtuels 1-120,text,true,,407,190,105,105,http://localhost:28080/api/products,19481,0,3
+1797209906124,18608,GET /api/products,200,,Utilisateurs virtuels 1-170,text,true,,407,190,104,104,http://localhost:28080/api/products,18510,0,2
+1797209905427,19322,GET /api/products,200,,Utilisateurs virtuels 1-136,text,true,,407,190,103,103,http://localhost:28080/api/products,19322,0,2
+1797209904283,20475,GET /api/products,200,,Utilisateurs virtuels 1-75,text,true,,407,190,102,102,http://localhost:28080/api/products,20475,0,2
+1797209909769,15150,GET /api/products,200,,Utilisateurs virtuels 1-69,text,true,,407,190,101,101,http://localhost:28080/api/products,14789,0,0
+1797209905593,19541,GET /api/products,200,,Utilisateurs virtuels 1-14,text,true,,407,190,100,100,http://localhost:28080/api/products,19540,0,0
+1797209904949,20296,GET /api/products,200,,Utilisateurs virtuels 1-110,text,true,,407,190,99,99,http://localhost:28080/api/products,20296,0,2
+1797209905763,19520,GET /api/products,200,,Utilisateurs virtuels 1-31,text,true,,407,190,98,98,http://localhost:28080/api/products,19520,0,0
+1797209904267,21026,GET /api/products,200,,Utilisateurs virtuels 1-74,text,true,,407,190,97,97,http://localhost:28080/api/products,21026,0,2
+1797209905066,20271,GET /api/products,200,,Utilisateurs virtuels 1-116,text,true,,407,190,96,96,http://localhost:28080/api/products,20271,0,2
+1797209906725,18623,GET /api/products,200,,Utilisateurs virtuels 1-200,text,true,,407,190,95,95,http://localhost:28080/api/products,18623,0,3
+1797209904467,20881,GET /api/products,200,,Utilisateurs virtuels 1-84,text,true,,407,190,95,95,http://localhost:28080/api/products,20656,0,2
+1797209904200,21257,GET /api/products,200,,Utilisateurs virtuels 1-71,text,true,,407,190,93,93,http://localhost:28080/api/products,21257,0,9
+1797209905166,20487,GET /api/products,200,,Utilisateurs virtuels 1-122,text,true,,407,190,92,92,http://localhost:28080/api/products,20487,0,3
+1797209912015,13837,GET /api/products,200,,Utilisateurs virtuels 1-94,text,true,,407,190,91,91,http://localhost:28080/api/products,13252,0,0
+1797209905975,19925,GET /api/products,200,,Utilisateurs virtuels 1-163,text,true,,407,190,90,90,http://localhost:28080/api/products,19924,0,2
+1797209903530,22776,GET /api/products,200,,Utilisateurs virtuels 1-42,text,true,,407,190,89,89,http://localhost:28080/api/products,22776,0,2
+1797209906063,20484,GET /api/products,200,,Utilisateurs virtuels 1-167,text,true,,407,190,88,88,http://localhost:28080/api/products,20483,0,3
+1797209905207,21340,GET /api/products,200,,Utilisateurs virtuels 1-124,text,true,,407,190,88,88,http://localhost:28080/api/products,21339,0,14
+1797209904565,22079,GET /api/products,200,,Utilisateurs virtuels 1-89,text,true,,407,190,86,86,http://localhost:28080/api/products,21936,0,2
+1797209905660,21171,GET /api/products,200,,Utilisateurs virtuels 1-147,text,true,,407,190,85,85,http://localhost:28080/api/products,20841,0,2
+1797209906430,21936,GET /api/products,200,,Utilisateurs virtuels 1-186,text,true,,407,190,84,84,http://localhost:28080/api/products,21936,0,2
+1797209904098,25379,GET /api/products,200,,Utilisateurs virtuels 1-65,text,true,,407,190,83,83,http://localhost:28080/api/products,25379,0,2
+1797209904323,25245,GET /api/products,200,,Utilisateurs virtuels 1-76,text,true,,407,190,82,82,http://localhost:28080/api/products,25089,0,11
+1797209905880,23727,GET /api/products,200,,Utilisateurs virtuels 1-156,text,true,,407,190,81,81,http://localhost:28080/api/products,23727,0,3
+1797209905890,23878,GET /api/products,200,,Utilisateurs virtuels 1-159,text,true,,407,190,80,80,http://localhost:28080/api/products,23260,0,3
+1797209904267,25967,GET /api/products,200,,Utilisateurs virtuels 1-73,text,true,,407,190,79,79,http://localhost:28080/api/products,25967,0,3
+1797209905802,24432,GET /api/products,200,,Utilisateurs virtuels 1-153,text,true,,407,190,79,79,http://localhost:28080/api/products,24432,0,3
+1797209905705,24627,GET /api/products,200,,Utilisateurs virtuels 1-148,text,true,,407,190,77,77,http://localhost:28080/api/products,24626,0,3
+1797209903562,26821,GET /api/products,200,,Utilisateurs virtuels 1-37,text,true,,407,190,76,76,http://localhost:28080/api/products,26811,0,2
+1797209906232,24484,GET /api/products,200,,Utilisateurs virtuels 1-173,text,true,,407,190,75,75,http://localhost:28080/api/products,24484,0,3
+1797209910784,20025,GET /api/products,200,,Utilisateurs virtuels 1-149,text,true,,407,190,74,74,http://localhost:28080/api/products,20021,0,0
+1797209905793,25449,GET /api/products,200,,Utilisateurs virtuels 1-154,text,true,,407,190,73,73,http://localhost:28080/api/products,25449,0,1
+1797209906479,24768,GET /api/products,200,,Utilisateurs virtuels 1-188,text,true,,407,190,72,72,http://localhost:28080/api/products,24763,0,3
+1797209905090,26214,GET /api/products,200,,Utilisateurs virtuels 1-118,text,true,,407,190,71,71,http://localhost:28080/api/products,26214,0,2
+1797209906508,25288,GET /api/products,200,,Utilisateurs virtuels 1-190,text,true,,407,190,70,70,http://localhost:28080/api/products,25162,0,2
+1797209905110,27141,GET /api/products,200,,Utilisateurs virtuels 1-119,text,true,,407,190,69,69,http://localhost:28080/api/products,27140,0,2
+1797209906359,25891,GET /api/products,200,,Utilisateurs virtuels 1-182,text,true,,407,190,69,69,http://localhost:28080/api/products,25891,0,2
+1797209907760,25573,GET /api/products,200,,Utilisateurs virtuels 1-12,text,true,,407,190,67,67,http://localhost:28080/api/products,25573,0,0
+1797209907844,25513,GET /api/products,200,,Utilisateurs virtuels 1-29,text,true,,407,190,66,66,http://localhost:28080/api/products,24199,0,0
+1797209907673,25782,GET /api/products,200,,Utilisateurs virtuels 1-19,text,true,,407,190,65,65,http://localhost:28080/api/products,25782,0,0
+1797209903460,30007,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-39,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,64,64,http://localhost:28080/api/products,0,0,5
+1797209903515,30003,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-30,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,63,63,http://localhost:28080/api/products,0,0,2
+1797209904633,28948,GET /api/products,200,,Utilisateurs virtuels 1-92,text,true,,407,190,62,62,http://localhost:28080/api/products,28948,0,3
+1797209904056,29707,GET /api/products,200,,Utilisateurs virtuels 1-63,text,true,,407,190,61,61,http://localhost:28080/api/products,29707,0,10
+1797209904182,30004,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-70,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,60,60,http://localhost:28080/api/products,0,0,3
+1797209905507,28689,GET /api/products,200,,Utilisateurs virtuels 1-139,text,true,,407,190,59,59,http://localhost:28080/api/products,28502,0,1
+1797209904354,30005,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-79,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,58,58,http://localhost:28080/api/products,0,0,2
+1797209910854,23885,GET /api/products,200,,Utilisateurs virtuels 1-60,text,true,,407,190,57,57,http://localhost:28080/api/products,23877,0,0
+1797209909268,25513,GET /api/products,200,,Utilisateurs virtuels 1-100,text,true,,407,190,56,56,http://localhost:28080/api/products,25513,0,0
+1797209907778,27172,GET /api/products,200,,Utilisateurs virtuels 1-114,text,true,,407,190,55,55,http://localhost:28080/api/products,27172,0,0
+1797209906397,28665,GET /api/products,200,,Utilisateurs virtuels 1-5,text,true,,407,190,54,54,http://localhost:28080/api/products,28664,0,0
+1797209905162,30003,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-121,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,53,53,http://localhost:28080/api/products,0,0,2
+1797209910535,24650,GET /api/products,200,,Utilisateurs virtuels 1-145,text,true,,407,190,52,52,http://localhost:28080/api/products,24650,0,0
+1797209906287,29026,GET /api/products,200,,Utilisateurs virtuels 1-177,text,true,,407,190,51,51,http://localhost:28080/api/products,28982,0,2
+1797209909081,26543,GET /api/products,200,,Utilisateurs virtuels 1-112,text,true,,407,190,50,50,http://localhost:28080/api/products,26543,0,0
+1797209905715,30003,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-150,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,49,49,http://localhost:28080/api/products,0,0,2
+1797209910387,25352,GET /api/products,200,,Utilisateurs virtuels 1-77,text,true,,407,190,48,48,http://localhost:28080/api/products,25352,0,0
+1797209911713,24122,GET /api/products,200,,Utilisateurs virtuels 1-133,text,true,,407,190,47,47,http://localhost:28080/api/products,24122,0,0
+1797209910641,25251,GET /api/products,200,,Utilisateurs virtuels 1-95,text,true,,407,190,46,46,http://localhost:28080/api/products,25251,0,0
+1797209910282,25632,GET /api/products,200,,Utilisateurs virtuels 1-56,text,true,,407,190,45,45,http://localhost:28080/api/products,25502,0,0
+1797209905949,30004,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-162,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,44,44,http://localhost:28080/api/products,0,0,3
+1797209905962,30018,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-161,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,43,43,http://localhost:28080/api/products,0,0,2
+1797209912301,23703,GET /api/products,200,,Utilisateurs virtuels 1-158,text,true,,407,190,42,42,http://localhost:28080/api/products,23576,0,0
+1797209906185,30010,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-172,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,41,41,http://localhost:28080/api/products,0,0,7
+1797209906210,30009,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-174,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,40,40,http://localhost:28080/api/products,0,0,4
+1797209906217,30003,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-175,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,39,39,http://localhost:28080/api/products,0,0,2
+1797209906271,30005,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-178,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,38,38,http://localhost:28080/api/products,0,0,3
+1797209906297,30002,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-13,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,37,37,http://localhost:28080/api/products,0,0,0
+1797209906296,30005,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-179,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,36,36,http://localhost:28080/api/products,0,0,3
+1797209906280,30022,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-176,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,35,35,http://localhost:28080/api/products,0,0,6
+1797209908420,27916,GET /api/products,200,,Utilisateurs virtuels 1-8,text,true,,407,190,34,34,http://localhost:28080/api/products,27861,0,0
+1797209906338,30009,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-180,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,33,33,http://localhost:28080/api/products,0,0,8
+1797209906390,30004,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-183,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,32,32,http://localhost:28080/api/products,0,0,2
+1797209906380,30015,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-181,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,32,32,http://localhost:28080/api/products,0,0,13
+1797209906414,30003,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-184,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,30,30,http://localhost:28080/api/products,0,0,2
+1797209906428,30015,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-185,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,29,29,http://localhost:28080/api/products,0,0,2
+1797209906450,30014,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-187,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,28,28,http://localhost:28080/api/products,0,0,2
+1797209911027,25462,GET /api/products,200,,Utilisateurs virtuels 1-101,text,true,,407,190,27,27,http://localhost:28080/api/products,25322,0,0
+1797209912002,24487,GET /api/products,200,,Utilisateurs virtuels 1-47,text,true,,407,190,27,27,http://localhost:28080/api/products,24395,0,0
+1797209906494,30004,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-189,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,25,25,http://localhost:28080/api/products,0,0,2
+1797209906526,30007,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-191,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,24,24,http://localhost:28080/api/products,0,0,3
+1797209906564,30001,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-20,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,23,23,http://localhost:28080/api/products,0,0,0
+1797209906580,30004,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-192,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,22,22,http://localhost:28080/api/products,0,0,2
+1797209906583,30016,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-194,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,21,21,http://localhost:28080/api/products,0,0,6
+1797209906602,30006,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-195,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,20,20,http://localhost:28080/api/products,0,0,4
+1797209906647,30006,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-196,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,19,19,http://localhost:28080/api/products,0,0,3
+1797209906897,29759,GET /api/products,200,,Utilisateurs virtuels 1-11,text,true,,407,190,18,18,http://localhost:28080/api/products,29759,0,0
+1797209906665,30003,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-197,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,17,17,http://localhost:28080/api/products,0,0,2
+1797209906679,30005,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-198,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,16,16,http://localhost:28080/api/products,0,0,3
+1797209906702,30004,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-199,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,15,15,http://localhost:28080/api/products,0,0,2
+1797209906882,30013,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-21,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,14,14,http://localhost:28080/api/products,0,0,0
+1797209907004,30009,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-27,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,13,13,http://localhost:28080/api/products,0,0,0
+1797209907264,30004,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-9,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,12,12,http://localhost:28080/api/products,0,0,0
+1797209907288,30011,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-15,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,11,11,http://localhost:28080/api/products,0,0,0
+1797209907381,30007,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-16,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,10,10,http://localhost:28080/api/products,0,0,0
+1797209912317,25301,GET /api/products,200,,Utilisateurs virtuels 1-25,text,true,,407,190,9,9,http://localhost:28080/api/products,25301,0,0
+1797209907783,30004,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,8,8,http://localhost:28080/api/products,0,0,0
+1797209907999,30001,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,7,7,http://localhost:28080/api/products,0,0,0
+1797209908311,29807,GET /api/products,200,,Utilisateurs virtuels 1-34,text,true,,407,190,6,6,http://localhost:28080/api/products,29807,0,0
+1797209911537,26791,GET /api/products,200,,Utilisateurs virtuels 1-62,text,true,,407,190,5,5,http://localhost:28080/api/products,26791,0,0
+1797209908899,30004,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-32,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,4,4,http://localhost:28080/api/products,0,0,0
+1797209911666,27285,GET /api/products,200,,Utilisateurs virtuels 1-64,text,true,,407,190,3,3,http://localhost:28080/api/products,27285,0,0
+1797209909077,30003,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-6,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,2,2,http://localhost:28080/api/products,0,0,0
+1797209909883,30015,GET /api/products,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Utilisateurs virtuels 1-26,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[Non HTTP response code: java.net.SocketTimeoutException]]]
+
+****** comparison: [[[200                                                    ]]]
+
+/",2711,0,1,1,http://localhost:28080/api/products,0,0,0

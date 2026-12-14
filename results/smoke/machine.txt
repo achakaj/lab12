@@ -1,0 +1,15 @@
+date=2026-12-14T00:41:05Z
+cpu_model=Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz
+nproc=8
+ram_mb=16135
+os=Microsoft Windows 11 Pro 10.0.26300
+kernel=MINGW64_NT-10.0-26300 3.5.7-463ebcdc.x86_64 x86_64
+docker_version=29.2.0
+docker_compose=5.0.2
+docker_ncpu=8
+docker_mem_mb=7816
+docker_os=Docker Desktop / 6.6.87.2-microsoft-standard-WSL2
+java=openjdk version "21.0.13.1" 2026-11-17 LTS
+node=v22.15.1
+php=8.2.12
+jmeter=5.6.3

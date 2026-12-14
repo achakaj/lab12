@@ -1,0 +1,89 @@
+===== serie 1, 2026-12-14T01:06:28Z =====
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.16)
+
+2026-12-14T00:43:06.425Z  INFO 1 --- [springboot-app] [           main] fr.fst.lab12.SpringbootApplication       : Starting SpringbootApplication v1.0.0 using Java 21.0.13.1 with PID 1 (/app/app.jar started by app in /app)
+2026-12-14T00:43:06.500Z  INFO 1 --- [springboot-app] [           main] fr.fst.lab12.SpringbootApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-12-14T00:43:46.514Z  INFO 1 --- [springboot-app] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-14T00:43:50.113Z  INFO 1 --- [springboot-app] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 2884 ms. Found 1 JPA repository interface.
+2026-12-14T00:44:30.708Z  INFO 1 --- [springboot-app] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-12-14T00:44:31.512Z  INFO 1 --- [springboot-app] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-14T00:44:31.513Z  INFO 1 --- [springboot-app] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.55]
+2026-12-14T00:44:37.678Z  INFO 1 --- [springboot-app] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-14T00:44:37.811Z  INFO 1 --- [springboot-app] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 88950 ms
+2026-12-14T00:45:01.895Z  INFO 1 --- [springboot-app] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-14T00:45:05.941Z  INFO 1 --- [springboot-app] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.53.Final
+2026-12-14T00:45:07.895Z  INFO 1 --- [springboot-app] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-14T00:45:22.976Z  INFO 1 --- [springboot-app] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-14T00:45:24.757Z  INFO 1 --- [springboot-app] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-14T00:45:32.313Z  INFO 1 --- [springboot-app] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6de610c6
+2026-12-14T00:45:32.403Z  INFO 1 --- [springboot-app] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-14T00:45:36.081Z  INFO 1 --- [springboot-app] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.46
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-14T00:46:10.136Z  INFO 1 --- [springboot-app] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-14T00:46:10.165Z  INFO 1 --- [springboot-app] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-14T00:46:21.466Z  INFO 1 --- [springboot-app] [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-14T00:46:58.392Z  INFO 1 --- [springboot-app] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-12-14T00:47:00.142Z  INFO 1 --- [springboot-app] [           main] fr.fst.lab12.SpringbootApplication       : Started SpringbootApplication in 253.273 seconds (process running for 277.997)
+2026-12-14T00:47:02.089Z  INFO 1 --- [springboot-app] [nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-14T00:47:02.090Z  INFO 1 --- [springboot-app] [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-14T00:47:02.104Z  INFO 1 --- [springboot-app] [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 8 ms
+2026-12-14T00:48:03.465Z  INFO 1 --- [springboot-app] [ionShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-14T00:48:03.687Z  INFO 1 --- [springboot-app] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-12-14T00:48:03.864Z  INFO 1 --- [springboot-app] [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-14T00:48:03.982Z  INFO 1 --- [springboot-app] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.16)
+
+2026-12-14T00:49:04.254Z  INFO 1 --- [springboot-app] [           main] fr.fst.lab12.SpringbootApplication       : Starting SpringbootApplication v1.0.0 using Java 21.0.13.1 with PID 1 (/app/app.jar started by app in /app)
+2026-12-14T00:49:04.336Z  INFO 1 --- [springboot-app] [           main] fr.fst.lab12.SpringbootApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-12-14T00:49:33.704Z  INFO 1 --- [springboot-app] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-14T00:49:34.905Z  INFO 1 --- [springboot-app] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 1081 ms. Found 1 JPA repository interface.
+2026-12-14T00:49:52.025Z  INFO 1 --- [springboot-app] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-12-14T00:49:52.627Z  INFO 1 --- [springboot-app] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-14T00:49:52.628Z  INFO 1 --- [springboot-app] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.55]
+2026-12-14T00:49:54.990Z  INFO 1 --- [springboot-app] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-14T00:49:55.009Z  INFO 1 --- [springboot-app] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 47748 ms
+2026-12-14T00:50:06.797Z  INFO 1 --- [springboot-app] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-14T00:50:09.587Z  INFO 1 --- [springboot-app] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.53.Final
+2026-12-14T00:50:11.588Z  INFO 1 --- [springboot-app] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-14T00:50:21.806Z  INFO 1 --- [springboot-app] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-14T00:50:22.421Z  INFO 1 --- [springboot-app] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-14T00:50:27.088Z  INFO 1 --- [springboot-app] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6de610c6
+2026-12-14T00:50:27.181Z  INFO 1 --- [springboot-app] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-14T00:50:30.487Z  INFO 1 --- [springboot-app] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.46
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-14T00:51:20.864Z  INFO 1 --- [springboot-app] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-14T00:51:20.954Z  INFO 1 --- [springboot-app] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-14T00:51:36.094Z  INFO 1 --- [springboot-app] [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-14T00:52:21.949Z  INFO 1 --- [springboot-app] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-12-14T00:52:22.636Z  INFO 1 --- [springboot-app] [           main] fr.fst.lab12.SpringbootApplication       : Started SpringbootApplication in 222.895 seconds (process running for 249.034)
+2026-12-14T00:52:31.542Z  INFO 1 --- [springboot-app] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-14T00:52:31.617Z  INFO 1 --- [springboot-app] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-14T00:52:31.724Z  INFO 1 --- [springboot-app] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 28 ms

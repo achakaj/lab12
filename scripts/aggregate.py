@@ -38,6 +38,7 @@ FW_LABEL = {
 FW_COLOR = {"spring": "#257de0", "express": "#f47230", "laravel": "#00b894", "laravel_artisan": "#f2a600"}
 FW_STYLE = {"spring": "-", "express": "-", "laravel": "-", "laravel_artisan": "--"}
 FW_MARKER = {"spring": "o", "express": "s", "laravel": "^", "laravel_artisan": "D"}
+FW_SHORT = {"spring": "Spring", "express": "Express", "laravel": "Laravel", "laravel_artisan": "Artisan*"}
 CONTAINER = {"spring": "spring_app", "express": "express_app", "laravel": "laravel_app", "laravel_artisan": "laravel_app"}
 APP_CPU_LIMIT = 0.5
 SMOKE_WARNING = "smoke, machine non dédiée, N=1, non représentatif"
@@ -264,41 +265,43 @@ def markdown(med, per_run, res_dir, mode, info):
         if sub.empty:
             continue
         lines.append(f"#### {title}{title_note}\n")
-        lines.append("| Framework | Users | N | Moy | Med | P90 | P95 | P99 | Debit | Erreurs % | CPU moy | CPU max | Mem moy | Mem pic | Seuil | Verdict |")
-        lines.append("|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---|")
+        lines.append("| API | Users | N | Moy | Med | P90 | P95 | P99 | Debit | Err % | CPU moy | CPU max | Mem moy | Mem pic | Verdict |")
+        lines.append("|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|")
         for _, r in sub.iterrows():
             lines.append(
-                f"| {FW_LABEL.get(r['framework'], r['framework'])} | {r['users']} | {r['runs']} | {fmt(r['avg_ms'])} | "
+                f"| {FW_SHORT.get(r['framework'], r['framework'])} | {r['users']} | {r['runs']} | {fmt(r['avg_ms'])} | "
                 f"{fmt(r['median_ms'])} | {fmt(r['p90_ms'])} | {fmt(r['p95_ms'])} | {fmt(r['p99_ms'])} | "
                 f"{fmt(r['throughput_rps'])} | {fmt(r['error_pct'], 2)} | {fmt(r.get('cpu_avg_pct_limit'))} | "
                 f"{fmt(r.get('cpu_max_pct_limit'))} | {fmt(r.get('mem_avg_mb'))} | {fmt(r.get('mem_peak_mb'))} | "
-                f"{thresholds(r['users'])[2]} | {r['verdict']} |")
-        lines.append("")
+                f"{r['verdict']} |")
+        lines.append("\nSeuils du verdict : " + " ; ".join(
+            f"{u} utilisateurs, {thresholds(u)[2]}" for u in sorted(sub["users"].unique()))
+            + ". CPU moy et max : docker stats. *Artisan = Laravel sur php artisan serve (serveur de dev).\n")
         if scenario == "crud":
             det = med[(med["scenario"] == "crud") & (med["label"] != "ALL")]
             if not det.empty:
                 lines.append(f"#### Detail par type de requete (scenario ecriture){title_note}\n")
-                lines.append("| Framework | Users | Requete | Echantillons | Moy | P95 | P99 | Debit | Erreurs % | Verdict |")
+                lines.append("| API | Users | Requete | Echantillons | Moy | P95 | P99 | Debit | Erreurs % | Verdict |")
                 lines.append("|---|---:|---|---:|---:|---:|---:|---:|---:|---|")
                 for _, r in det.sort_values(["framework", "users", "label"],
                                             key=lambda s: s.map({f: i for i, f in enumerate(FW_ORDER)})
                                             if s.name == "framework" else s).iterrows():
                     lines.append(
-                        f"| {FW_LABEL.get(r['framework'], r['framework'])} | {r['users']} | {r['label']} | "
+                        f"| {FW_SHORT.get(r['framework'], r['framework'])} | {r['users']} | {r['label']} | "
                         f"{int(r['samples'])} | {fmt(r['avg_ms'])} | {fmt(r['p95_ms'])} | {fmt(r['p99_ms'])} | "
                         f"{fmt(r['throughput_rps'])} | {fmt(r['error_pct'], 2)} | {r['verdict']} |")
                 lines.append("")
 
     allrows = med[med["label"] == "ALL"]
     lines.append(f"#### Controles : injecteur JMeter, MySQL, etat de la base, logs{title_note}\n")
-    lines.append("| Framework | Scenario | Users | CPU JMeter moy (% hote) | CPU JMeter max | CPU hote moy (%) | CPU API cgroup moy (% limite) | MySQL CPU moy (% d'un coeur) | Lignes apres test | Lignes attendues | Lignes ERROR | OOM |")
+    lines.append("| API | Scen. | Users | JMeter moy (% hote) | JMeter max | Hote moy (%) | API cgroup (% limite) | MySQL (% coeur) | Lignes apres | Lignes attendues | ERROR | OOM |")
     lines.append("|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|")
     oom = per_run[per_run["label"] == "ALL"].groupby(["framework", "scenario", "users"])["oom_killed"].apply(
         lambda s: "oui" if s.astype(str).str.lower().eq("true").any() else "non") if "oom_killed" in per_run else None
     for _, r in allrows.iterrows():
         o = oom.get((r["framework"], r["scenario"], r["users"]), "n/d") if oom is not None else "n/d"
         lines.append(
-            f"| {r['framework']} | {r['scenario']} | {r['users']} | {fmt(r.get('jmeter_cpu_avg_pct_host'))} | "
+            f"| {FW_SHORT.get(r['framework'], r['framework'])} | {r['scenario']} | {r['users']} | {fmt(r.get('jmeter_cpu_avg_pct_host'))} | "
             f"{fmt(r.get('jmeter_cpu_max_pct_host'))} | {fmt(r.get('host_cpu_avg_pct'))} | "
             f"{fmt(r.get('cgroup_cpu_avg_pct_limit'))} | "
             f"{fmt(r.get('mysql_cpu_avg_pct_core'))} | {fmt(r.get('rows_after'), 0)} | "
@@ -376,7 +379,11 @@ def charts(med, out_dir, mode):
         made.append(fname)
         line_chart(sub, "throughput_rps", "requetes / s", f"Debit vs utilisateurs, scenario {sname}{note}",
                    f"{scenario}_debit.png")
-        line_chart(sub, "cpu_avg_pct_limit", "CPU moyen (% de la limite 0,5 CPU)",
+        # compteur cgroup si disponible (docker stats renvoie parfois 0 % ou plus de 100 % de la limite)
+        cpu_col = "cgroup_cpu_avg_pct_limit" if sub.get("cgroup_cpu_avg_pct_limit") is not None \
+            and sub["cgroup_cpu_avg_pct_limit"].notna().any() else "cpu_avg_pct_limit"
+        cpu_src = "compteur cgroup" if cpu_col.startswith("cgroup") else "docker stats"
+        line_chart(sub, cpu_col, f"CPU moyen (% de la limite 0,5 CPU, {cpu_src})",
                    f"CPU moyen de l'API vs utilisateurs, scenario {sname}{note}", f"{scenario}_cpu.png")
         line_chart(sub, "mem_peak_mb", "memoire pic (Mo, limite 512)",
                    f"Memoire pic de l'API vs utilisateurs, scenario {sname}{note}", f"{scenario}_memoire.png")
@@ -426,7 +433,12 @@ def main():
     docs = ROOT / "docs"
     md_text = markdown(med, per_run, res_dir, args.mode, info)
     (docs / f"results_{args.mode}.md").write_text(md_text, encoding="utf-8")
-    made = charts(med, docs / "charts" / args.mode, args.mode)
+    try:
+        made = charts(med, docs / "charts" / args.mode, args.mode)
+    except (ValueError, OverflowError) as err:
+        # un graphique rate ne doit pas empecher l'ecriture des tableaux
+        print(f"graphiques incomplets : {err}", file=sys.stderr)
+        made = sorted(p.name for p in (docs / "charts" / args.mode).glob("*.png"))
     if update_report(md_text, args.mode):
         print(f"docs/RAPPORT.md mis a jour (section RESULTATS_{args.mode.upper()})")
     print(f"{len(per_run)} lignes par execution, {len(med)} lignes agregees, {len(made)} graphiques")

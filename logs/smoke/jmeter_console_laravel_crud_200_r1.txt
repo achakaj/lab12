@@ -1,0 +1,14 @@
+WARNING: package sun.awt.X11 not in java.desktop
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+Creating summariser <summary>
+Created the tree successfully using jmeter/testplan.jmx
+Starting standalone test @ 2026 Dec 14 03:08:30 WET (1797217710290)
+Waiting for possible Shutdown/StopTestNow/HeapDump/ThreadDump message on port 4445
+summary +    242 in 00:00:28 =    8.6/s Avg: 10634 Min:  2078 Max: 16535 Err:     0 (0.00%) Active: 41 Started: 200 Finished: 159
+summary +     40 in 00:00:04 =    9.5/s Avg: 16238 Min: 15302 Max: 16882 Err:     0 (0.00%) Active: 0 Started: 200 Finished: 200
+summary =    282 in 00:00:32 =    8.8/s Avg: 11429 Min:  2078 Max: 16882 Err:     0 (0.00%)
+Tidying up ...    @ 2026 Dec 14 03:09:04 WET (1797217744217)
+... end of run
