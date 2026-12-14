@@ -96,7 +96,11 @@ def verdict(row):
 
 
 def jtl_metrics(path):
-    df = pd.read_csv(path, low_memory=False)
+    try:
+        df = pd.read_csv(path, low_memory=False)
+    except pd.errors.EmptyDataError:
+        print(f"fichier vide ignore : {path.name}", file=sys.stderr)
+        return [], None
     if df.empty:
         return [], None
     df["end"] = df["timeStamp"] + df["elapsed"]
@@ -122,6 +126,11 @@ def jtl_metrics(path):
             "error_pct": 100.0 * (1 - g["ok"].mean()),
             "http_5xx": int(g["is5xx"].sum()),
         })
+    # lignes attendues apres le test : 3 + POST reussis - DELETE reussis
+    # (le planificateur JMeter coupe des chaines POST/PUT/DELETE en cours a la fin du test)
+    posts = int((df["label"].str.startswith("POST") & df["ok"]).sum())
+    deletes = int((df["label"].str.startswith("DELETE") & df["ok"]).sum())
+    rows[0]["expected_rows"] = 3 + posts - deletes
     return rows, (t0, t1)
 
 
@@ -259,8 +268,8 @@ def markdown(med, per_run, res_dir, mode, info):
 
     allrows = med[med["label"] == "ALL"]
     lines.append(f"#### Controles : injecteur JMeter, MySQL, etat de la base, logs{title_note}\n")
-    lines.append("| Framework | Scenario | Users | CPU JMeter moy (% hote) | CPU JMeter max | CPU hote moy (%) | MySQL CPU moy (% d'un coeur) | Lignes apres test | Lignes ERROR | OOM |")
-    lines.append("|---|---|---:|---:|---:|---:|---:|---:|---:|---|")
+    lines.append("| Framework | Scenario | Users | CPU JMeter moy (% hote) | CPU JMeter max | CPU hote moy (%) | MySQL CPU moy (% d'un coeur) | Lignes apres test | Lignes attendues | Lignes ERROR | OOM |")
+    lines.append("|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---|")
     oom = per_run[per_run["label"] == "ALL"].groupby(["framework", "scenario", "users"])["oom_killed"].apply(
         lambda s: "oui" if s.astype(str).str.lower().eq("true").any() else "non") if "oom_killed" in per_run else None
     for _, r in allrows.iterrows():
@@ -268,8 +277,11 @@ def markdown(med, per_run, res_dir, mode, info):
         lines.append(
             f"| {r['framework']} | {r['scenario']} | {r['users']} | {fmt(r.get('jmeter_cpu_avg_pct_host'))} | "
             f"{fmt(r.get('jmeter_cpu_max_pct_host'))} | {fmt(r.get('host_cpu_avg_pct'))} | "
-            f"{fmt(r.get('mysql_cpu_avg_pct_core'))} | {fmt(r.get('rows_after'), 0)} | {fmt(r.get('log_errors'), 0)} | {o} |")
-    lines.append("")
+            f"{fmt(r.get('mysql_cpu_avg_pct_core'))} | {fmt(r.get('rows_after'), 0)} | "
+            f"{fmt(r.get('expected_rows'), 0)} | {fmt(r.get('log_errors'), 0)} | {o} |")
+    lines.append("\nLignes attendues = 3 + POST reussis - DELETE reussis : en fin de test le planificateur JMeter "
+                 "interrompt des chaines POST, PUT, DELETE en cours, il reste donc des lignes. Si les deux colonnes "
+                 "sont egales, aucune ligne n'a ete perdue ni dupliquee. La base est remise a 3 lignes apres chaque test.\n")
 
     startup = res_dir / "startup.csv"
     if startup.exists():
@@ -310,8 +322,8 @@ def charts(med, out_dir, mode):
         ax.set_ylabel(ylabel)
         ax.set_title(title, fontsize=10)
         ax.set_xticks(sorted(sub["users"].unique()))
-        ax.set_ylim(bottom=0)
         if own:
+            ax.set_ylim(bottom=0)
             ax.legend(frameon=False, fontsize=8)
             fig.tight_layout()
             fig.savefig(out_dir / fname, dpi=120)
@@ -326,6 +338,9 @@ def charts(med, out_dir, mode):
         fig, axes = plt.subplots(1, 2, figsize=(11, 4.2), sharey=True)
         line_chart(sub, "avg_ms", "latence (ms)", "Moyenne", None, ax=axes[0])
         line_chart(sub, "p95_ms", "latence (ms)", "P95", None, ax=axes[1])
+        axes[0].relim()
+        axes[0].autoscale_view()
+        axes[0].set_ylim(bottom=0)
         axes[0].legend(frameon=False, fontsize=8)
         fig.suptitle(f"Latence vs utilisateurs, scenario {sname}{note}", fontsize=11)
         fig.tight_layout()
