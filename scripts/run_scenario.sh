@@ -64,9 +64,28 @@ if [ "$jm_status" -ne 0 ]; then
   exit "$jm_status"
 fi
 
-# Etat de la table AVANT le reset : en CRUD la chaine POST/PUT/DELETE doit la laisser a 3 lignes
-rows_after="$(docker exec -e MYSQL_PWD="$MYSQL_ROOT_PASSWORD" mysql_lab \
-  mysql -uroot -N -B "${MYSQL_DATABASE:-products_db}" -e 'SELECT COUNT(*) FROM products' | tr -d '\r')"
+count_rows() {
+  docker exec -e MYSQL_PWD="$MYSQL_ROOT_PASSWORD" mysql_lab \
+    mysql -uroot -N -B "${MYSQL_DATABASE:-products_db}" -e 'SELECT COUNT(*) FROM products' | tr -d '\r'
+}
+
+# Vidange : un serveur sature (ex. artisan serve) peut encore traiter des requetes en file
+# apres l'arret de JMeter. On attend que le nombre de lignes soit stable avant de compter et de reset.
+drain_start=$(date +%s)
+prev="$(count_rows)"
+while true; do
+  sleep 3
+  rows_after="$(count_rows)"
+  if [ "$rows_after" = "$prev" ]; then
+    break
+  fi
+  prev="$rows_after"
+  if [ $(( $(date +%s) - drain_start )) -ge "${DRAIN_TIMEOUT:-180}" ]; then
+    echo "$name : la table change encore apres ${DRAIN_TIMEOUT:-180}s" >&2
+    break
+  fi
+done
+drain_s=$(( $(date +%s) - drain_start ))
 
 # Logs de l'API pendant le test, lignes ERROR et OOM kill
 docker logs --since "$start_iso" "$container" > "$log_dir/app_$name.log" 2>&1 || true
@@ -80,8 +99,8 @@ scripts/reset_db.sh > /dev/null
 
 if [ "${WARMUP:-0}" != "1" ]; then
   runs_csv="$res_dir/runs.csv"
-  [ -f "$runs_csv" ] || echo "name;framework;scenario;users;ramp;duration;run;start;end;rows_after;log_errors;oom_killed" > "$runs_csv"
-  echo "$name;$fw;$scenario;$users;$ramp;$duration;$run;$start_iso;$end_iso;$rows_after;$log_errors;$oom" >> "$runs_csv"
+  [ -f "$runs_csv" ] || echo "name;framework;scenario;users;ramp;duration;run;start;end;rows_after;log_errors;oom_killed;drain_s" > "$runs_csv"
+  echo "$name;$fw;$scenario;$users;$ramp;$duration;$run;$start_iso;$end_iso;$rows_after;$log_errors;$oom;$drain_s" >> "$runs_csv"
 
   if [ "${DASHBOARD:-1}" = "1" ]; then
     # -o exige un dossier vide ou inexistant (le sujet reutilise "reports" et echoue)
@@ -92,4 +111,4 @@ if [ "${WARMUP:-0}" != "1" ]; then
       || echo "generation du tableau de bord echouee pour $name" >&2
   fi
 fi
-log "fin $name (lignes apres test : $rows_after)"
+log "fin $name (lignes apres test : $rows_after, vidange ${drain_s}s)"

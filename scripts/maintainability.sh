@@ -35,6 +35,10 @@ size_mb() {
   docker image inspect -f '{{.Size}}' "$1" | awk '{printf "%.0f", $1/1000/1000}'
 }
 
+disk_size() {
+  docker image ls --format '{{.Size}}' "$1" | head -1
+}
+
 build_time() {
   local svc="$1" t0
   t0=$(date +%s)
@@ -63,7 +67,8 @@ startup() {
   echo "| Lignes de code applicatif (non vides) | $loc_spring | $loc_express | $loc_laravel |"
   echo "| Lignes Dockerfile et configuration serveur | $loc_docker_spring | $loc_docker_express | $loc_docker_laravel |"
   echo "| Dependances embarquees (jars, paquets npm, paquets composer) | $deps_spring | $deps_express | $deps_laravel |"
-  echo "| Taille de l'image (Mo) | $(size_mb lab12-spring:latest) | $(size_mb lab12-express:latest) | $(size_mb lab12-laravel:latest) |"
+  echo "| Taille de l'image, contenu compresse (Mo, docker image inspect) | $(size_mb lab12-spring:latest) | $(size_mb lab12-express:latest) | $(size_mb lab12-laravel:latest) |"
+  echo "| Taille de l'image sur disque (docker image ls) | $(disk_size lab12-spring:latest) | $(disk_size lab12-express:latest) | $(disk_size lab12-laravel:latest) |"
   echo "| Build sans cache (s) | $bt_spring | $bt_express | $bt_laravel |"
   echo "| Demarrage jusqu'a healthy, mediane (s, mode $mode) | $(startup spring) | $(startup express) | $(startup laravel) |"
 } > "$out"

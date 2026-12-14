@@ -164,6 +164,28 @@ def stats_metrics(path, container, window, ncpu):
     return out
 
 
+def cgroup_cpu(path, window):
+    """CPU moyen reel (compteur cgroup usage_usec) pendant la fenetre JMeter, en % de la limite."""
+    if not path.exists():
+        return {}
+    df = pd.read_csv(path, sep=";").sort_values("timestamp_ms")
+    if window:
+        inside = df[(df["timestamp_ms"] >= window[0]) & (df["timestamp_ms"] <= window[1])]
+        if len(inside) < 2:
+            # test court : on prend les releves qui encadrent la fenetre (un peu de repos inclus)
+            before = df[df["timestamp_ms"] <= window[0]].tail(1)
+            after = df[df["timestamp_ms"] >= window[1]].head(1)
+            inside = pd.concat([before, inside, after])
+        df = inside
+    if len(df) < 2:
+        return {}
+    used_s = (df["usage_usec"].iloc[-1] - df["usage_usec"].iloc[0]) / 1e6
+    wall_s = (df["timestamp_ms"].iloc[-1] - df["timestamp_ms"].iloc[0]) / 1e3
+    if wall_s <= 0:
+        return {}
+    return {"cgroup_cpu_avg_pct_limit": 100.0 * used_s / wall_s / APP_CPU_LIMIT}
+
+
 def jmeter_cpu(path):
     if not path.exists():
         return {}
@@ -189,6 +211,7 @@ def collect(res_dir, ncpu):
         rows, window = jtl_metrics(jtl)
         res = stats_metrics(res_dir / f"stats_{jtl.stem}.csv", CONTAINER.get(fw, ""), window, ncpu)
         jm = jmeter_cpu(res_dir / f"jmcpu_{jtl.stem}.csv")
+        jm.update(cgroup_cpu(res_dir / f"stats_{jtl.stem}.cgroup.csv", window))
         meta = runs_meta.get(jtl.stem)
         for r in rows:
             rec = {"name": jtl.stem, "framework": fw, "scenario": scenario, "users": users, "run": run}
@@ -268,8 +291,8 @@ def markdown(med, per_run, res_dir, mode, info):
 
     allrows = med[med["label"] == "ALL"]
     lines.append(f"#### Controles : injecteur JMeter, MySQL, etat de la base, logs{title_note}\n")
-    lines.append("| Framework | Scenario | Users | CPU JMeter moy (% hote) | CPU JMeter max | CPU hote moy (%) | MySQL CPU moy (% d'un coeur) | Lignes apres test | Lignes attendues | Lignes ERROR | OOM |")
-    lines.append("|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---|")
+    lines.append("| Framework | Scenario | Users | CPU JMeter moy (% hote) | CPU JMeter max | CPU hote moy (%) | CPU API cgroup moy (% limite) | MySQL CPU moy (% d'un coeur) | Lignes apres test | Lignes attendues | Lignes ERROR | OOM |")
+    lines.append("|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|")
     oom = per_run[per_run["label"] == "ALL"].groupby(["framework", "scenario", "users"])["oom_killed"].apply(
         lambda s: "oui" if s.astype(str).str.lower().eq("true").any() else "non") if "oom_killed" in per_run else None
     for _, r in allrows.iterrows():
@@ -277,11 +300,14 @@ def markdown(med, per_run, res_dir, mode, info):
         lines.append(
             f"| {r['framework']} | {r['scenario']} | {r['users']} | {fmt(r.get('jmeter_cpu_avg_pct_host'))} | "
             f"{fmt(r.get('jmeter_cpu_max_pct_host'))} | {fmt(r.get('host_cpu_avg_pct'))} | "
+            f"{fmt(r.get('cgroup_cpu_avg_pct_limit'))} | "
             f"{fmt(r.get('mysql_cpu_avg_pct_core'))} | {fmt(r.get('rows_after'), 0)} | "
             f"{fmt(r.get('expected_rows'), 0)} | {fmt(r.get('log_errors'), 0)} | {o} |")
     lines.append("\nLignes attendues = 3 + POST reussis - DELETE reussis : en fin de test le planificateur JMeter "
                  "interrompt des chaines POST, PUT, DELETE en cours, il reste donc des lignes. Si les deux colonnes "
-                 "sont egales, aucune ligne n'a ete perdue ni dupliquee. La base est remise a 3 lignes apres chaque test.\n")
+                 "sont egales, aucune ligne n'a ete perdue ni dupliquee. La base est remise a 3 lignes apres chaque test. "
+                 "CPU API cgroup = compteur usage_usec du conteneur sur la fenetre du test (valeur exacte, "
+                 "contrairement a docker stats qui peut depasser 100 % de la limite) ; n/d si non releve.\n")
 
     startup = res_dir / "startup.csv"
     if startup.exists():
