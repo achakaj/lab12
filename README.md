@@ -5,8 +5,9 @@ les scripts qui déroulent tout le protocole de mesure, et le rapport (`docs/RAP
 
 **Important : les chiffres présents dans le dépôt viennent d'un test de fumée** (`QUICK=1`, 10 s par palier,
 une seule répétition, machine partagée avec d'autres builds au même moment). Ils valident la chaîne de mesure
-mais ne disent rien de fiable sur les frameworks. Les mesures finales se font avec la commande ci-dessous,
-sur une machine calme.
+mais les valeurs absolues ne sont pas fiables. Je n'ai pas lancé le protocole complet (machine partagée avec
+d'autres projets) : les conclusions du rapport (partie 6) s'appuient sur les tendances du smoke et sont
+présentées comme indicatives. Le protocole complet se lance avec la commande ci-dessous, sur une machine calme.
 
 ## Reproduire en une commande
 

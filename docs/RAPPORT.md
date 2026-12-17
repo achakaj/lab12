@@ -406,19 +406,23 @@ temps, à cause des autres builds. Les latences absolues sont donc sans valeur. 
 Les écarts de latence et de débit entre frameworks visibles ci-dessus (par exemple Express devant les autres)
 ne sont pas interprétables : N=1, 10 s par palier et une charge parasite qui varie d'un test à l'autre.
 
-## 4.3 Mesures finales (à produire sur une machine dédiée)
+## 4.3 Protocole complet (non exécuté dans cette version)
 
-Les mesures finales n'ont pas été lancées dans cette version : la machine était partagée avec d'autres builds
-lourds, donc un run de 4 h aurait donné des chiffres biaisés et non reproductibles. Pour les produire :
+Je n'ai pas lancé le protocole complet (environ 4 h, ou 1 h 30 avec `REPEATS=1`). Ma machine est utilisée
+pour d'autres projets en même temps (une quinzaine de conteneurs Docker, CPU déjà autour de 75 % à vide) : un
+run complet dans ces conditions aurait donné des chiffres aussi bruités que le smoke, pour beaucoup plus de
+temps. Les conclusions de la partie 6 s'appuient donc uniquement sur le passage smoke, avec les précautions
+indiquées.
 
-1. Fermer les autres applications et conteneurs gourmands, brancher le portable sur secteur, désactiver la mise
-   en veille.
-2. Lancer **`./scripts/run_all.sh`** depuis la racine du lab (une seule commande, environ 4 h ; `REPEATS=1`
-   pour environ 1 h 30).
+Tout est prêt pour le refaire sur une machine calme :
+
+1. Fermer les autres applications et conteneurs gourmands, brancher le portable sur secteur.
+2. Lancer **`./scripts/run_all.sh`** depuis la racine du lab (`REPEATS=1` pour la version courte). Le script
+   empêche la mise en veille pendant le run.
 3. Le script termine par `python scripts/aggregate.py --mode full`, qui écrit `results/full/summary.csv`,
    `docs/results_full.md`, les graphiques de `docs/charts/full/` et **remplace automatiquement la section
-   ci-dessous** dans ce rapport. Ensuite `./scripts/maintainability.sh full` met à jour le tableau de la
-   section 5.3, et la commande pandoc de l'annexe régénère le PDF.
+   ci-dessous**. Ensuite `./scripts/maintainability.sh full` met à jour la section 5.3, et la commande pandoc de
+   l'annexe régénère le PDF.
 
 <!-- RESULTATS_FULL:DEBUT -->
 *Section vide : le protocole complet n'a pas encore été exécuté.*
@@ -427,8 +431,8 @@ lourds, donc un run de 4 h aurait donné des chiffres biaisés et non reproducti
 # 5. Analyse critique
 
 Cette section donne le cadre d'interprétation. Les explications ci-dessous sont des mécanismes connus des trois
-plateformes ; elles devront être confrontées aux mesures complètes, et je signale à chaque fois ce que les
-mesures doivent montrer pour les confirmer ou les infirmer.
+plateformes. Je les compare aux tendances du passage smoke dans la partie 6, en gardant en tête que ces mesures
+sont indicatives.
 
 ## 5.1 Caractéristiques intrinsèques
 
@@ -542,24 +546,54 @@ résultats smoke actuels (N=1, 10 s) sont entièrement dans la catégorie « bru
 
 # 6. Conclusion et recommandations
 
-À ce stade je ne conclus pas sur un classement : les seules mesures disponibles sont des tests de fumée sur une
-machine chargée. Ce que le lab montre déjà de manière solide :
+## 6.1 Ce que le lab montre de manière solide
 
-- la chaîne de mesure est complète et reproductible en une commande, avec des garde-fous (contrat vérifié,
-  base remise à zéro et contrôlée, une API à la fois, échauffement, rotation de l'ordre, CPU de l'injecteur
-  relevé) ;
-- plusieurs pièges du sujet faussent complètement une comparaison s'ils ne sont pas corrigés (artisan serve,
-  identifiants PUT et DELETE fixes, durée JMeter ignorée, stats prises après le test) ;
-- aucun framework ne domine par principe : le modèle d'exécution (JVM avec JIT, boucle d'événements, processus
-  PHP) détermine où se trouve le coût (démarrage et mémoire pour la JVM, CPU par requête pour PHP, un seul fil
-  pour Node).
+- La chaîne de mesure est complète et reproductible en une commande, avec des garde-fous : contrat vérifié
+  (mêmes réponses JSON sur les trois API), base remise à zéro et contrôlée, une API à la fois, échauffement,
+  rotation de l'ordre, CPU de l'injecteur relevé.
+- Plusieurs pièges du sujet faussent complètement une comparaison s'ils ne sont pas corrigés : artisan serve,
+  identifiants PUT et DELETE fixes, durée JMeter ignorée, stats prises une seule fois après le test.
+- Aucune perte ni duplication d'écriture sur les 32 tests, aucune erreur applicative, aucun OOM.
 
-Recommandations à vérifier avec les mesures complètes : pour une équipe Java et un service amené à grossir,
-Spring Boot apporte robustesse et outillage au prix de la mémoire et du démarrage ; pour une API légère
-orientée entrées-sorties, Express est simple et sobre ; pour une application métier complète développée vite par
-une équipe PHP, Laravel reste pertinent à condition de le servir avec FPM et OPcache, jamais avec artisan serve.
-Dans tous les cas, la mise à l'échelle horizontale (plusieurs conteneurs derrière un répartiteur) compte plus
-que le choix du framework une fois la limite CPU d'une instance atteinte.
+## 6.2 Tendances observées (smoke, indicatif)
+
+Les valeurs absolues du smoke ne valent rien (machine saturée, N=1, 10 s par palier), et tous les verdicts sont
+en échec pour cette raison. Mais certaines tendances reviennent dans **tous** les paliers et dans les deux
+scénarios, alors que la charge parasite variait d'un test à l'autre. Je les retiens comme indicatives :
+
+| Observation | Valeurs smoke | Fiabilité |
+|---|---|---|
+| Express a le meilleur débit et la plus faible latence | lecture à 10 utilisateurs : 47,1 req/s et 209 ms, contre 13,9 req/s (Laravel) et 10,5 req/s (Spring) ; même ordre aux 8 paliers | moyenne : ordre constant, écarts exacts non fiables |
+| Spring est le plus lent sous 0,5 CPU | lecture à 200 utilisateurs : 15,5 % d'expirations à 30 s ; écriture à 10 utilisateurs : 6,5 s en moyenne | faible : 10 s par palier ne laissent pas le JIT chauffer, la JVM est désavantagée |
+| Mémoire : Express < Laravel < Spring | 31 à 41 Mo, 80 à 86 Mo, 210 à 260 Mo | bonne : la mémoire dépend peu de la charge CPU parasite |
+| Démarrage : Spring beaucoup plus long | 258 s jusqu'à healthy, contre 12 s (Express) et 20 s (Laravel) | moyenne : N=1, mais écart d'un facteur 10 |
+| artisan serve n'est pas plus lent que FPM dans ce passage | lecture à 10 utilisateurs : 20,7 req/s contre 13,9 req/s | faible ; le vrai problème d'artisan est ailleurs (voir ci-dessous) |
+
+Ces tendances sont cohérentes avec la partie 5.1 : Node traite les entrées-sorties MySQL sans bloquer et a le
+plus petit coût par requête ; la JVM paie son démarrage, sa mémoire fixe et son JIT, ce qui pèse lourd avec un
+demi-CPU et des paliers courts ; PHP-FPM réamorce Laravel à chaque requête. Avec des paliers longs, la JVM
+pourrait rattraper une partie de son retard une fois le code compilé : c'est le point que le protocole complet
+devrait trancher en premier.
+
+Le résultat artisan est contre-intuitif mais s'explique : avec 0,5 CPU, les 10 workers de FPM n'ont pas plus de
+calcul disponible qu'un seul processus artisan, et FPM ajoute le passage par nginx. Le défaut d'artisan serve que j'ai réellement constaté n'est pas la vitesse mais la
+fiabilité : au premier passage il a exécuté 59 POST après que JMeter les a abandonnés (annexe 7.3). Ma
+recommandation reste donc de ne jamais l'utiliser hors développement.
+
+## 6.3 Recommandations
+
+- Pour une API légère orientée entrées-sorties avec peu de ressources : **Express**, le meilleur débit et la plus
+  faible mémoire dans toutes mes mesures, et le plus simple à empaqueter.
+- Pour une équipe Java et un service amené à grossir : **Spring Boot**, pour la robustesse et l'outillage, en
+  prévoyant plus de mémoire, plus d'un demi-CPU et un démarrage long (healthchecks avec un `start_period`
+  généreux).
+- Pour une application métier complète développée vite par une équipe PHP : **Laravel**, servi avec FPM et
+  OPcache, jamais avec artisan serve.
+- Dans tous les cas, une fois la limite CPU d'une instance atteinte, la mise à l'échelle horizontale
+  (plusieurs conteneurs derrière un répartiteur) compte plus que le choix du framework.
+
+Le classement exact (écarts en pourcentage, P95 et P99 en régime établi) reste à confirmer avec le protocole
+complet sur une machine dédiée (partie 4.3).
 
 # 7. Annexes
 
